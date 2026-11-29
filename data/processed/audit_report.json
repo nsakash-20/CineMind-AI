@@ -1,0 +1,669 @@
+{
+    "source_counts": {
+        "watched_rows": 238,
+        "rating_rows": 237,
+        "like_rows": 35,
+        "diary_rows": 131,
+        "review_rows": 44,
+        "watchlist_rows": 36
+    },
+    "unique_movie_records": 369,
+    "diary_events_preserved": 131,
+    "watchlist_records": 36,
+    "rated_movies": 237,
+    "liked_movies": 35,
+    "reviewed_movies": 44,
+    "ambiguous_title_year_matches": [
+        {
+            "title": "sinners",
+            "year": "2025",
+            "uri_count": 2
+        },
+        {
+            "title": "the fantastic 4: first steps",
+            "year": "2025",
+            "uri_count": 2
+        },
+        {
+            "title": "f1",
+            "year": "2025",
+            "uri_count": 2
+        },
+        {
+            "title": "thunderbolts*",
+            "year": "2025",
+            "uri_count": 2
+        },
+        {
+            "title": "a minecraft movie",
+            "year": "2025",
+            "uri_count": 2
+        },
+        {
+            "title": "superman",
+            "year": "2025",
+            "uri_count": 2
+        },
+        {
+            "title": "marty supreme",
+            "year": "2025",
+            "uri_count": 2
+        },
+        {
+            "title": "dhurandhar the revenge",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "the housemaid",
+            "year": "2025",
+            "uri_count": 2
+        },
+        {
+            "title": "knives out",
+            "year": "2019",
+            "uri_count": 2
+        },
+        {
+            "title": "american psycho",
+            "year": "2000",
+            "uri_count": 2
+        },
+        {
+            "title": "the truman show",
+            "year": "1998",
+            "uri_count": 2
+        },
+        {
+            "title": "me before you",
+            "year": "2016",
+            "uri_count": 2
+        },
+        {
+            "title": "project hail mary",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "michael",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "avengers: infinity war",
+            "year": "2018",
+            "uri_count": 2
+        },
+        {
+            "title": "avengers: endgame",
+            "year": "2019",
+            "uri_count": 2
+        },
+        {
+            "title": "the avengers",
+            "year": "2012",
+            "uri_count": 2
+        },
+        {
+            "title": "hacksaw ridge",
+            "year": "2016",
+            "uri_count": 2
+        },
+        {
+            "title": "war machine",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "captain america: the first avenger",
+            "year": "2011",
+            "uri_count": 2
+        },
+        {
+            "title": "the dark knight",
+            "year": "2008",
+            "uri_count": 2
+        },
+        {
+            "title": "batman begins",
+            "year": "2005",
+            "uri_count": 2
+        },
+        {
+            "title": "oldboy",
+            "year": "2003",
+            "uri_count": 2
+        },
+        {
+            "title": "prisoners",
+            "year": "2013",
+            "uri_count": 2
+        },
+        {
+            "title": "source code",
+            "year": "2011",
+            "uri_count": 2
+        },
+        {
+            "title": "friends with benefits",
+            "year": "2011",
+            "uri_count": 2
+        },
+        {
+            "title": "yes man",
+            "year": "2008",
+            "uri_count": 2
+        },
+        {
+            "title": "dil bechara",
+            "year": "2020",
+            "uri_count": 2
+        },
+        {
+            "title": "the matrix",
+            "year": "1999",
+            "uri_count": 2
+        },
+        {
+            "title": "peaky blinders: the immortal man",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "adolescence",
+            "year": "2025",
+            "uri_count": 2
+        },
+        {
+            "title": "deadpool & wolverine",
+            "year": "2024",
+            "uri_count": 2
+        },
+        {
+            "title": "gran turismo",
+            "year": "2023",
+            "uri_count": 2
+        },
+        {
+            "title": "mission: impossible – the final reckoning",
+            "year": "2025",
+            "uri_count": 2
+        },
+        {
+            "title": "loki",
+            "year": "2021",
+            "uri_count": 2
+        },
+        {
+            "title": "shang-chi and the legend of the ten rings",
+            "year": "2021",
+            "uri_count": 2
+        },
+        {
+            "title": "ratatouille",
+            "year": "2007",
+            "uri_count": 2
+        },
+        {
+            "title": "3 idiots",
+            "year": "2009",
+            "uri_count": 2
+        },
+        {
+            "title": "the drama",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "the devil wears prada",
+            "year": "2006",
+            "uri_count": 2
+        },
+        {
+            "title": "the matrix reloaded",
+            "year": "2003",
+            "uri_count": 2
+        },
+        {
+            "title": "miss peregrine's home for peculiar children",
+            "year": "2016",
+            "uri_count": 2
+        },
+        {
+            "title": "10 things i hate about you",
+            "year": "1999",
+            "uri_count": 2
+        },
+        {
+            "title": "lee cronin's the mummy",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "parasite",
+            "year": "2019",
+            "uri_count": 2
+        },
+        {
+            "title": "the secret life of pets",
+            "year": "2016",
+            "uri_count": 2
+        },
+        {
+            "title": "hoppers",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "obsession",
+            "year": "2025",
+            "uri_count": 2
+        },
+        {
+            "title": "top gun: maverick",
+            "year": "2022",
+            "uri_count": 2
+        },
+        {
+            "title": "the secret life of pets 2",
+            "year": "2019",
+            "uri_count": 2
+        },
+        {
+            "title": "kill bill: vol. 1",
+            "year": "2003",
+            "uri_count": 2
+        },
+        {
+            "title": "kill bill: vol. 2",
+            "year": "2004",
+            "uri_count": 2
+        },
+        {
+            "title": "we're the millers",
+            "year": "2013",
+            "uri_count": 2
+        },
+        {
+            "title": "mortal kombat ii",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "the sheep detectives",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "the prestige",
+            "year": "2006",
+            "uri_count": 2
+        },
+        {
+            "title": "zodiac",
+            "year": "2007",
+            "uri_count": 2
+        },
+        {
+            "title": "blade runner 2049",
+            "year": "2017",
+            "uri_count": 2
+        },
+        {
+            "title": "cj7",
+            "year": "2008",
+            "uri_count": 2
+        },
+        {
+            "title": "hollow man",
+            "year": "2000",
+            "uri_count": 2
+        },
+        {
+            "title": "the hangover",
+            "year": "2009",
+            "uri_count": 2
+        },
+        {
+            "title": "mollywood times",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "pulp fiction",
+            "year": "1994",
+            "uri_count": 2
+        },
+        {
+            "title": "sapta sagaradaache ello – side a",
+            "year": "2023",
+            "uri_count": 2
+        },
+        {
+            "title": "sapta sagaradaache ello - side b",
+            "year": "2023",
+            "uri_count": 2
+        },
+        {
+            "title": "reservoir dogs",
+            "year": "1992",
+            "uri_count": 2
+        },
+        {
+            "title": "zindagi na milegi dobara",
+            "year": "2011",
+            "uri_count": 2
+        },
+        {
+            "title": "superbad",
+            "year": "2007",
+            "uri_count": 2
+        },
+        {
+            "title": "incendies",
+            "year": "2010",
+            "uri_count": 2
+        },
+        {
+            "title": "backrooms",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "doctor strange",
+            "year": "2016",
+            "uri_count": 2
+        },
+        {
+            "title": "the shining",
+            "year": "1980",
+            "uri_count": 2
+        },
+        {
+            "title": "crazy, stupid, love.",
+            "year": "2011",
+            "uri_count": 2
+        },
+        {
+            "title": "the odyssey",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "the curious case of benjamin button",
+            "year": "2008",
+            "uri_count": 2
+        },
+        {
+            "title": "requiem for a dream",
+            "year": "2000",
+            "uri_count": 2
+        },
+        {
+            "title": "alita: battle angel",
+            "year": "2019",
+            "uri_count": 2
+        },
+        {
+            "title": "rockstar",
+            "year": "2011",
+            "uri_count": 2
+        },
+        {
+            "title": "spider-man: brand new day",
+            "year": "2026",
+            "uri_count": 3
+        },
+        {
+            "title": "monsters, inc.",
+            "year": "2001",
+            "uri_count": 2
+        },
+        {
+            "title": "the bride!",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "the invite",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "minions & monsters",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "x-men",
+            "year": "2000",
+            "uri_count": 2
+        },
+        {
+            "title": "x2",
+            "year": "2003",
+            "uri_count": 2
+        },
+        {
+            "title": "minions: the rise of gru",
+            "year": "2022",
+            "uri_count": 2
+        },
+        {
+            "title": "toxic",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "scott pilgrim vs. the world",
+            "year": "2010",
+            "uri_count": 2
+        },
+        {
+            "title": "grand theft auto vi: an extended look",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "x-men: the last stand",
+            "year": "2006",
+            "uri_count": 2
+        },
+        {
+            "title": "how to lose a guy in 10 days",
+            "year": "2003",
+            "uri_count": 2
+        },
+        {
+            "title": "blue beetle",
+            "year": "2023",
+            "uri_count": 2
+        },
+        {
+            "title": "the adam project",
+            "year": "2022",
+            "uri_count": 2
+        },
+        {
+            "title": "no hard feelings",
+            "year": "2023",
+            "uri_count": 2
+        },
+        {
+            "title": "dev.d",
+            "year": "2009",
+            "uri_count": 2
+        },
+        {
+            "title": "get out",
+            "year": "2017",
+            "uri_count": 2
+        },
+        {
+            "title": "the end of oak street",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "rose island",
+            "year": "2020",
+            "uri_count": 2
+        },
+        {
+            "title": "x-men: first class",
+            "year": "2011",
+            "uri_count": 2
+        },
+        {
+            "title": "free guy",
+            "year": "2021",
+            "uri_count": 2
+        },
+        {
+            "title": "x-men: days of future past",
+            "year": "2014",
+            "uri_count": 2
+        },
+        {
+            "title": "x-men: apocalypse",
+            "year": "2016",
+            "uri_count": 2
+        },
+        {
+            "title": "doctor strange in the multiverse of madness",
+            "year": "2022",
+            "uri_count": 2
+        },
+        {
+            "title": "what women want",
+            "year": "2000",
+            "uri_count": 2
+        },
+        {
+            "title": "donnie darko",
+            "year": "2001",
+            "uri_count": 2
+        },
+        {
+            "title": "eternal sunshine of the spotless mind",
+            "year": "2004",
+            "uri_count": 2
+        },
+        {
+            "title": "everything everywhere all at once",
+            "year": "2022",
+            "uri_count": 2
+        },
+        {
+            "title": "12 angry men",
+            "year": "1957",
+            "uri_count": 2
+        },
+        {
+            "title": "dorothy",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "a story of derry",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "colony",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "resident evil",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "verity",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "scene",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "heart of the beast",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "the lord of the rings: the fellowship of the ring",
+            "year": "2001",
+            "uri_count": 2
+        },
+        {
+            "title": "ramayana: rise of a legend",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "visionquest",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "other mommy",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "love of your life",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "the invention of lying",
+            "year": "2009",
+            "uri_count": 2
+        },
+        {
+            "title": "gifted",
+            "year": "2017",
+            "uri_count": 2
+        },
+        {
+            "title": "monsters university",
+            "year": "2013",
+            "uri_count": 2
+        },
+        {
+            "title": "cold storage",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "godzilla minus one",
+            "year": "2023",
+            "uri_count": 2
+        },
+        {
+            "title": "the social reckoning",
+            "year": "2026",
+            "uri_count": 2
+        },
+        {
+            "title": "barbarian",
+            "year": "2022",
+            "uri_count": 2
+        },
+        {
+            "title": "weapons",
+            "year": "2025",
+            "uri_count": 2
+        },
+        {
+            "title": "american beauty",
+            "year": "1999",
+            "uri_count": 2
+        }
+    ],
+    "metadata_status": "Not enriched yet"
+}
