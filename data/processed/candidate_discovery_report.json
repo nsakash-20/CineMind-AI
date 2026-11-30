@@ -1,0 +1,13 @@
+{
+    "genres_used": [
+        "Drama",
+        "Mystery",
+        "Animation",
+        "Crime",
+        "Thriller"
+    ],
+    "watched_movies_excluded": 227,
+    "pages_per_genre": 2,
+    "candidate_count": 119,
+    "excluded_watched_count": 42
+}

@@ -34,6 +34,54 @@ class TMDBClient:
             "accept": "application/json"
         })
 
+
+    def discover_movies(
+        self,
+        genre_ids=None,
+        page=1,
+        min_vote_count=50,
+        min_year=2000,
+        sort_by="popularity.desc"
+    ):
+        """
+        Discover movie candidates from TMDB.
+        Returns movies matching the requested genre IDs.
+        """
+
+        url = f"{BASE_URL}/discover/movie"
+
+        params = {
+            "include_adult": False,
+            "include_video": False,
+            "sort_by": sort_by,
+            "vote_count.gte": min_vote_count,
+            "primary_release_date.gte": f"{min_year}-01-01",
+            "page": page
+        }
+
+        if genre_ids:
+            params["with_genres"] = ",".join(
+                str(genre_id) for genre_id in genre_ids
+            )
+
+        response = self.session.get(
+            url,
+            params=params,
+            timeout=30
+        )
+
+        response.raise_for_status()
+
+        data = response.json()
+
+        return {
+            "page": data.get("page", page),
+            "total_pages": data.get("total_pages", 0),
+            "total_results": data.get("total_results", 0),
+            "results": data.get("results", [])
+        }
+
+
     def request(self, endpoint, params=None):
         url = f"{BASE_URL}/{endpoint}"
 
