@@ -1,0 +1,51 @@
+{
+    "tmdb_id": 274870,
+    "title": "Passengers",
+    "release_date": "2016-12-21",
+    "genres": [
+        "Drama",
+        "Romance",
+        "Science Fiction"
+    ],
+    "directors": [
+        "Morten Tyldum"
+    ],
+    "cast": [
+        "Jennifer Lawrence",
+        "Chris Pratt",
+        "Michael Sheen",
+        "Laurence Fishburne",
+        "Andy Garcia",
+        "Vince Foster",
+        "Kara Flowers",
+        "Conor Brophy",
+        "Julee Cerda",
+        "Aurora Perrineau"
+    ],
+    "keywords": [
+        "android",
+        "spacecraft",
+        "asteroid",
+        "isolation",
+        "shower",
+        "hibernation",
+        "swimming pool",
+        "automation",
+        "space",
+        "robot",
+        "space station",
+        "lying",
+        "gravity",
+        "trapped in space",
+        "shocking",
+        "malfunction",
+        "cryonics",
+        "proprietary",
+        "fusion reactor"
+    ],
+    "overview": "A spacecraft traveling to a distant colony planet and transporting thousands of people has a malfunction in its sleep chambers. As a result, two passengers are awakened 90 years early.",
+    "original_language": "en",
+    "production_countries": [
+        "United States"
+    ]
+}

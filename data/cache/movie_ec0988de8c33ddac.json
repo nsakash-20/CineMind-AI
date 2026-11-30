@@ -1,0 +1,40 @@
+{
+    "tmdb_id": 36658,
+    "title": "X2",
+    "release_date": "2003-04-27",
+    "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+    ],
+    "directors": [
+        "Bryan Singer"
+    ],
+    "cast": [
+        "Hugh Jackman",
+        "Patrick Stewart",
+        "Ian McKellen",
+        "James Marsden",
+        "Brian Cox",
+        "Famke Janssen",
+        "Halle Berry",
+        "Alan Cumming",
+        "Aaron Stanford",
+        "Rebecca Romijn"
+    ],
+    "keywords": [
+        "superhero",
+        "mutant",
+        "based on comic",
+        "sequel",
+        "superhuman",
+        "super power",
+        "discrimination",
+        "excited"
+    ],
+    "overview": "Professor Charles Xavier and his team of genetically gifted superheroes face a rising tide of anti-mutant sentiment led by Col. William Stryker. Storm, Wolverine and Jean Grey must join Magneto and Mystique to unhinge Stryker's scheme to exterminate all mutants.",
+    "original_language": "en",
+    "production_countries": [
+        "United States"
+    ]
+}

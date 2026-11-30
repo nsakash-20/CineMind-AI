@@ -1,0 +1,54 @@
+{
+    "tmdb_id": 862,
+    "title": "Toy Story",
+    "release_date": "1995-11-22",
+    "genres": [
+        "Family",
+        "Comedy",
+        "Animation",
+        "Adventure"
+    ],
+    "directors": [
+        "John Lasseter"
+    ],
+    "cast": [
+        "Tom Hanks",
+        "Tim Allen",
+        "Don Rickles",
+        "Jim Varney",
+        "Wallace Shawn",
+        "John Ratzenberger",
+        "Annie Potts",
+        "John Morris",
+        "Erik von Detten",
+        "Laurie Metcalf"
+    ],
+    "keywords": [
+        "rescue",
+        "friendship",
+        "mission",
+        "jealousy",
+        "villain",
+        "bullying",
+        "elementary school",
+        "rivalry",
+        "anthropomorphism",
+        "friends",
+        "computer animation",
+        "buddy",
+        "walkie talkie",
+        "toy car",
+        "boy next door",
+        "new toy",
+        "neighborhood",
+        "toy comes to life",
+        "resourcefulness",
+        "toy",
+        "3d animation"
+    ],
+    "overview": "Led by Woody, Andy's toys live happily in his room until Andy's birthday brings Buzz Lightyear onto the scene. Afraid of losing his place in Andy's heart, Woody plots against Buzz. But when circumstances separate Buzz and Woody from their owner, the duo eventually learns to put aside their differences.",
+    "original_language": "en",
+    "production_countries": [
+        "United States"
+    ]
+}

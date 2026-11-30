@@ -1,0 +1,39 @@
+{
+    "tmdb_id": 396535,
+    "title": "Train to Busan",
+    "release_date": "2016-07-20",
+    "genres": [
+        "Action",
+        "Horror",
+        "Thriller",
+        "Adventure"
+    ],
+    "directors": [
+        "Yeon Sang-ho"
+    ],
+    "cast": [
+        "Gong Yoo",
+        "Kim Su-an",
+        "Jung Yu-mi",
+        "Don Lee",
+        "Choi Woo-shik",
+        "An So-hee",
+        "Kim Eui-sung",
+        "Ye Su-jeong",
+        "Park Myung-shin",
+        "Choi Gwi-hwa"
+    ],
+    "keywords": [
+        "zombie",
+        "train",
+        "survival horror",
+        "pandemic",
+        "busan, south korea",
+        "south korea"
+    ],
+    "overview": "When a zombie virus pushes Korea into a state of emergency, those trapped on an express train to Busan must fight for their own survival.",
+    "original_language": "ko",
+    "production_countries": [
+        "South Korea"
+    ]
+}

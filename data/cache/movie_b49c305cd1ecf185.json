@@ -1,0 +1,50 @@
+{
+    "tmdb_id": 272,
+    "title": "Batman Begins",
+    "release_date": "2005-06-10",
+    "genres": [
+        "Drama",
+        "Crime",
+        "Action"
+    ],
+    "directors": [
+        "Christopher Nolan"
+    ],
+    "cast": [
+        "Christian Bale",
+        "Michael Caine",
+        "Liam Neeson",
+        "Katie Holmes",
+        "Gary Oldman",
+        "Cillian Murphy",
+        "Tom Wilkinson",
+        "Rutger Hauer",
+        "Ken Watanabe",
+        "Mark Boone Junior"
+    ],
+    "keywords": [
+        "martial arts",
+        "undercover",
+        "loss of loved one",
+        "secret identity",
+        "crime fighter",
+        "superhero",
+        "based on comic",
+        "rivalry",
+        "ninja",
+        "vigilante",
+        "tragic hero",
+        "super power",
+        "haunted by the past",
+        "evil doctor",
+        "master villain",
+        "unfulfilled love",
+        "inspirational"
+    ],
+    "overview": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman.",
+    "original_language": "en",
+    "production_countries": [
+        "United Kingdom",
+        "United States"
+    ]
+}

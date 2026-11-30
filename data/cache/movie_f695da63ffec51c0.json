@@ -1,0 +1,62 @@
+{
+    "tmdb_id": 157336,
+    "title": "Interstellar",
+    "release_date": "2014-11-04",
+    "genres": [
+        "Adventure",
+        "Drama",
+        "Science Fiction"
+    ],
+    "directors": [
+        "Christopher Nolan"
+    ],
+    "cast": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Michael Caine",
+        "Jessica Chastain",
+        "Casey Affleck",
+        "Wes Bentley",
+        "Topher Grace",
+        "Mackenzie Foy",
+        "Ellen Burstyn",
+        "John Lithgow"
+    ],
+    "keywords": [
+        "spacecraft",
+        "race against time",
+        "artificial intelligence (a.i.)",
+        "nasa",
+        "time warp",
+        "dystopia",
+        "expedition",
+        "time travel",
+        "space travel",
+        "wormhole",
+        "famine",
+        "hibernation",
+        "black hole",
+        "quantum mechanics",
+        "family relationships",
+        "space",
+        "planet",
+        "astronaut",
+        "scientist",
+        "single father",
+        "space station",
+        "gravity",
+        "space adventure",
+        "time-manipulation",
+        "cryonics",
+        "father daughter relationship",
+        "2060s",
+        "audacious",
+        "enthusiastic"
+    ],
+    "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+    "original_language": "en",
+    "production_countries": [
+        "United Kingdom",
+        "United States"
+    ]
+}

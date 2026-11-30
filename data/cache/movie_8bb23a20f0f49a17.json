@@ -1,0 +1,45 @@
+{
+    "tmdb_id": 24,
+    "title": "Kill Bill: Vol. 1",
+    "release_date": "2003-10-10",
+    "genres": [
+        "Action",
+        "Crime"
+    ],
+    "directors": [
+        "Quentin Tarantino"
+    ],
+    "cast": [
+        "Uma Thurman",
+        "Lucy Liu",
+        "Vivica A. Fox",
+        "Daryl Hannah",
+        "David Carradine",
+        "Michael Madsen",
+        "Julie Dreyfus",
+        "Chiaki Kuriyama",
+        "Sonny Chiba",
+        "Gordon Liu Chia-hui"
+    ],
+    "keywords": [
+        "martial arts",
+        "japan",
+        "kung fu",
+        "sword",
+        "yakuza",
+        "katana",
+        "sword fight",
+        "revenge",
+        "vigilante",
+        "female yakuza",
+        "female protagonist",
+        "retribution",
+        "dreary",
+        "extreme violence"
+    ],
+    "overview": "An assassin is shot by her ruthless employer, Bill, and other members of their assassination circle – but she lives to plot her vengeance.",
+    "original_language": "en",
+    "production_countries": [
+        "United States"
+    ]
+}

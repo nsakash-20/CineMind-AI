@@ -1,0 +1,39 @@
+{
+    "tmdb_id": 361743,
+    "title": "Top Gun: Maverick",
+    "release_date": "2022-05-21",
+    "genres": [
+        "Action",
+        "Drama"
+    ],
+    "directors": [
+        "Joseph Kosinski"
+    ],
+    "cast": [
+        "Tom Cruise",
+        "Miles Teller",
+        "Jennifer Connelly",
+        "Bashir Salahuddin",
+        "Jon Hamm",
+        "Charles Parnell",
+        "Monica Barbaro",
+        "Lewis Pullman",
+        "Jay Ellis",
+        "Danny Ramirez"
+    ],
+    "keywords": [
+        "fighter pilot",
+        "u.s. navy",
+        "sequel",
+        "nuclear weapons",
+        "military",
+        "aircraft carrier",
+        "naval aviation",
+        "war"
+    ],
+    "overview": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen.",
+    "original_language": "en",
+    "production_countries": [
+        "United States"
+    ]
+}

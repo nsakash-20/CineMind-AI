@@ -1,0 +1,44 @@
+{
+    "tmdb_id": 271110,
+    "title": "Captain America: Civil War",
+    "release_date": "2016-04-27",
+    "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+    ],
+    "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+    ],
+    "cast": [
+        "Chris Evans",
+        "Robert Downey Jr.",
+        "Scarlett Johansson",
+        "Sebastian Stan",
+        "Anthony Mackie",
+        "Don Cheadle",
+        "Jeremy Renner",
+        "Chadwick Boseman",
+        "Paul Bettany",
+        "Elizabeth Olsen"
+    ],
+    "keywords": [
+        "superhero",
+        "based on comic",
+        "sequel",
+        "super soldier",
+        "aftercreditsstinger",
+        "duringcreditsstinger",
+        "marvel cinematic universe (mcu)",
+        "superhero teamup",
+        "versus fighting",
+        "versus"
+    ],
+    "overview": "Following the events of Age of Ultron, the collective governments of the world pass an act designed to regulate all superhuman activity. This polarizes opinion amongst the Avengers, causing two factions to side with Iron Man or Captain America, which causes an epic battle between former allies.",
+    "original_language": "en",
+    "production_countries": [
+        "United States",
+        "Germany"
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "tmdb_id": 11324,
+    "title": "Shutter Island",
+    "release_date": "2010-02-14",
+    "genres": [
+        "Drama",
+        "Thriller",
+        "Mystery"
+    ],
+    "directors": [
+        "Martin Scorsese"
+    ],
+    "cast": [
+        "Leonardo DiCaprio",
+        "Mark Ruffalo",
+        "Ben Kingsley",
+        "Max von Sydow",
+        "Michelle Williams",
+        "Emily Mortimer",
+        "Patricia Clarkson",
+        "Jackie Earle Haley",
+        "Ted Levine",
+        "John Carroll Lynch"
+    ],
+    "keywords": [
+        "island",
+        "based on novel or book",
+        "concentration camp",
+        "hurricane",
+        "investigation",
+        "psychiatric hospital",
+        "mental institution",
+        "escaped patient",
+        "psychologist",
+        "psychological thriller",
+        "doctor",
+        "missing person",
+        "ex military",
+        "neo-noir",
+        "criminally insane",
+        "1950s",
+        "philosophical",
+        "haunting past",
+        "inspirational",
+        "visions",
+        "mystery",
+        "intense",
+        "depressing",
+        "dachau"
+    ],
+    "overview": "World War II soldier-turned-U.S. Marshal Teddy Daniels investigates the disappearance of a patient from a hospital for the criminally insane, but his efforts are compromised by troubling visions and a mysterious doctor.",
+    "original_language": "en",
+    "production_countries": [
+        "United States"
+    ]
+}

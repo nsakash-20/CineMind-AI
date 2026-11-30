@@ -1,0 +1,48 @@
+{
+    "tmdb_id": 350,
+    "title": "The Devil Wears Prada",
+    "release_date": "2006-06-29",
+    "genres": [
+        "Drama",
+        "Comedy"
+    ],
+    "directors": [
+        "David Frankel"
+    ],
+    "cast": [
+        "Meryl Streep",
+        "Anne Hathaway",
+        "Emily Blunt",
+        "Stanley Tucci",
+        "Simon Baker",
+        "Adrian Grenier",
+        "Tracie Thoms",
+        "Rich Sommer",
+        "Daniel Sunjata",
+        "David Marshall Grant"
+    ],
+    "keywords": [
+        "new york city",
+        "journalist",
+        "paris, france",
+        "based on novel or book",
+        "journalism",
+        "fashion journal",
+        "assistant",
+        "job entrant",
+        "job interview",
+        "editor-in-chief",
+        "fashion",
+        "fashion magazine",
+        "bullied",
+        "city life",
+        "fashion industry",
+        "ambivalent",
+        "workplace drama"
+    ],
+    "overview": "A young woman from the Midwest gets more than she bargained for when she moves to New York to become a writer and ends up as the assistant to the tyrannical, larger-than-life editor-in-chief of a major fashion magazine.",
+    "original_language": "en",
+    "production_countries": [
+        "United States"
+    ]
+}

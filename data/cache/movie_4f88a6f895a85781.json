@@ -1,0 +1,42 @@
+{
+    "tmdb_id": 383498,
+    "title": "Deadpool 2",
+    "release_date": "2018-05-15",
+    "genres": [
+        "Action",
+        "Comedy",
+        "Adventure"
+    ],
+    "directors": [
+        "David Leitch"
+    ],
+    "cast": [
+        "Ryan Reynolds",
+        "Josh Brolin",
+        "Morena Baccarin",
+        "Julian Dennison",
+        "Zazie Beetz",
+        "T.J. Miller",
+        "Leslie Uggams",
+        "Karan Soni",
+        "Brianna Hildebrand",
+        "Jack Kesy"
+    ],
+    "keywords": [
+        "hero",
+        "superhero",
+        "mutant",
+        "mercenary",
+        "based on comic",
+        "sequel",
+        "breaking the fourth wall",
+        "aftercreditsstinger",
+        "duringcreditsstinger",
+        "joyful"
+    ],
+    "overview": "Wisecracking mercenary Deadpool battles the evil and powerful Cable and other bad guys to save a boy's life.",
+    "original_language": "en",
+    "production_countries": [
+        "United States"
+    ]
+}

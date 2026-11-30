@@ -2,6 +2,7 @@
 import os
 import json
 import time
+import hashlib
 import requests
 
 from pathlib import Path
@@ -93,7 +94,13 @@ class TMDBClient:
 
     def enrich_movie(self, title, year=None):
 
-        cache_file = CACHE_DIR / f"{title.lower().replace(' ', '_')}_{year}.json"
+        cache_key = f"{title.strip().lower()}_{year}"
+
+        cache_hash = hashlib.sha256(
+            cache_key.encode("utf-8")
+        ).hexdigest()[:16]
+
+        cache_file = CACHE_DIR / f"movie_{cache_hash}.json"
 
         if cache_file.exists():
             with open(cache_file, "r", encoding="utf-8") as file:

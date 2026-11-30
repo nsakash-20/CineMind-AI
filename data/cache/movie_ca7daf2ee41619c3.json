@@ -1,0 +1,53 @@
+{
+    "tmdb_id": 49026,
+    "title": "The Dark Knight Rises",
+    "release_date": "2012-07-17",
+    "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+    ],
+    "directors": [
+        "Christopher Nolan"
+    ],
+    "cast": [
+        "Christian Bale",
+        "Gary Oldman",
+        "Tom Hardy",
+        "Joseph Gordon-Levitt",
+        "Anne Hathaway",
+        "Marion Cotillard",
+        "Morgan Freeman",
+        "Michael Caine",
+        "Matthew Modine",
+        "Alon Aboutboul"
+    ],
+    "keywords": [
+        "airplane",
+        "fight",
+        "burglar",
+        "hostage",
+        "secret identity",
+        "crime fighter",
+        "superhero",
+        "villainess",
+        "time bomb",
+        "based on comic",
+        "cover-up",
+        "vigilante",
+        "tragic hero",
+        "mobile",
+        "terrorism",
+        "destruction",
+        "fighting",
+        "criminal underworld",
+        "cat burglar",
+        "flood"
+    ],
+    "overview": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy.",
+    "original_language": "en",
+    "production_countries": [
+        "United Kingdom",
+        "United States"
+    ]
+}

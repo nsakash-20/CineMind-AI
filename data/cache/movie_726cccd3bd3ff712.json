@@ -1,0 +1,48 @@
+{
+    "tmdb_id": 557,
+    "title": "Spider-Man",
+    "release_date": "2002-05-01",
+    "genres": [
+        "Action",
+        "Science Fiction"
+    ],
+    "directors": [
+        "Sam Raimi"
+    ],
+    "cast": [
+        "Tobey Maguire",
+        "Willem Dafoe",
+        "Kirsten Dunst",
+        "James Franco",
+        "Cliff Robertson",
+        "Rosemary Harris",
+        "J.K. Simmons",
+        "Joe Manganiello",
+        "Gerry Becker",
+        "Bill Nunn"
+    ],
+    "keywords": [
+        "new york city",
+        "adolescence",
+        "photographer",
+        "loss of loved one",
+        "photography",
+        "secret identity",
+        "hostility",
+        "superhero",
+        "spider",
+        "bad boss",
+        "villain",
+        "based on comic",
+        "teenage boy",
+        "teenage love",
+        "evil",
+        "super villain",
+        "taking responsibility"
+    ],
+    "overview": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
+    "original_language": "en",
+    "production_countries": [
+        "United States"
+    ]
+}

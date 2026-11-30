@@ -1,0 +1,68 @@
+{
+    "tmdb_id": 14,
+    "title": "American Beauty",
+    "release_date": "1999-09-15",
+    "genres": [
+        "Drama"
+    ],
+    "directors": [
+        "Sam Mendes"
+    ],
+    "cast": [
+        "Kevin Spacey",
+        "Annette Bening",
+        "Thora Birch",
+        "Wes Bentley",
+        "Mena Suvari",
+        "Peter Gallagher",
+        "Allison Janney",
+        "Chris Cooper",
+        "Scott Bakula",
+        "Sam Robards"
+    ],
+    "keywords": [
+        "estate agent",
+        "adultery",
+        "depression",
+        "first time",
+        "virgin",
+        "cheating",
+        "parent child relationship",
+        "age difference",
+        "midlife crisis",
+        "cheerleader",
+        "dark comedy",
+        "rose",
+        "melancholy",
+        "dysfunctional family",
+        "suburbia",
+        "coming of age",
+        "sexual fantasy",
+        "dysfunctional marriage",
+        "marijuana",
+        "loneliness",
+        "love affair",
+        "biting",
+        "exercise",
+        "extramarital affair",
+        "voyeurism",
+        "quitting a job",
+        "neighborhood",
+        "philosophical",
+        "satirical",
+        "retired army man",
+        "closeted homosexual",
+        "singing in a car",
+        "gay theme",
+        "introspective",
+        "intimate",
+        "existential",
+        "teenager",
+        "camcorder"
+    ],
+    "overview": "Lester Burnham, a depressed suburban father in a mid-life crisis, decides to turn his hectic life around after developing an infatuation with his daughter's attractive friend.",
+    "original_language": "en",
+    "production_countries": [
+        "United States"
+    ]
+}

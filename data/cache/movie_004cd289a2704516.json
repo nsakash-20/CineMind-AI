@@ -1,0 +1,40 @@
+{
+    "tmdb_id": 781732,
+    "title": "Animal",
+    "release_date": "2023-12-01",
+    "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+    ],
+    "directors": [
+        "Sandeep Reddy Vanga"
+    ],
+    "cast": [
+        "Ranbir Kapoor",
+        "Rashmika Mandanna",
+        "Anil Kapoor",
+        "Bobby Deol",
+        "Triptii Dimri",
+        "Prem Chopra",
+        "Suresh Oberoi",
+        "Shakti Kapoor",
+        "Upendra Limaye",
+        "Babloo Prithiveeraj"
+    ],
+    "keywords": [
+        "fistfight",
+        "shootout",
+        "held at gunpoint",
+        "machine gun",
+        "hand to hand combat",
+        "action hero",
+        "father son conflict",
+        "complex relationship"
+    ],
+    "overview": "The hardened son of a powerful industrialist returns home after years abroad and vows to take bloody revenge on those threatening his father's life.",
+    "original_language": "hi",
+    "production_countries": [
+        "India"
+    ]
+}

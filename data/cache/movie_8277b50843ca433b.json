@@ -1,0 +1,47 @@
+{
+    "tmdb_id": 680,
+    "title": "Pulp Fiction",
+    "release_date": "1994-09-10",
+    "genres": [
+        "Thriller",
+        "Crime",
+        "Comedy"
+    ],
+    "directors": [
+        "Quentin Tarantino"
+    ],
+    "cast": [
+        "John Travolta",
+        "Samuel L. Jackson",
+        "Uma Thurman",
+        "Bruce Willis",
+        "Ving Rhames",
+        "Harvey Keitel",
+        "Eric Stoltz",
+        "Tim Roth",
+        "Amanda Plummer",
+        "Maria de Medeiros"
+    ],
+    "keywords": [
+        "drug dealer",
+        "drug crime",
+        "gangster",
+        "dark comedy",
+        "stolen money",
+        "crime boss",
+        "redemption",
+        "los angeles, california",
+        "theft",
+        "couple",
+        "nonlinear timeline",
+        "multiple storylines",
+        "disturbed",
+        "aggressive",
+        "neo-noir"
+    ],
+    "overview": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper. Their adventures unfurl in three stories that ingeniously trip back and forth in time.",
+    "original_language": "en",
+    "production_countries": [
+        "United States"
+    ]
+}
