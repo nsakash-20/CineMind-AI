@@ -34,6 +34,12 @@
     ],
     "overview": "The hardened son of a powerful industrialist returns home after years abroad and vows to take bloody revenge on those threatening his father's life.",
     "original_language": "hi",
+    "belongs_to_collection": {
+        "id": 1214005,
+        "name": "The Animal Collection",
+        "poster_path": "/pvln6CVs6fRjEzkiM5iD9eUQ5z8.jpg",
+        "backdrop_path": "/s3daocymDj7mVcRS5cyJhcS798e.jpg"
+    },
     "production_countries": [
         "India"
     ]

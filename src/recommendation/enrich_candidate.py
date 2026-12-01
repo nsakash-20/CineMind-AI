@@ -48,7 +48,10 @@ def main():
 
         tmdb_id = str(movie["tmdb_id"])
 
-        if tmdb_id in enriched:
+        if (
+            tmdb_id in enriched
+            and "belongs_to_collection" in enriched[tmdb_id]
+        ):
             continue
 
         print(
@@ -93,6 +96,7 @@ def main():
                 "original_language": details.get(
                     "original_language"
                 ),
+                "belongs_to_collection": details.get("belongs_to_collection"),
                 "metadata_status": "enriched"
             }
 

@@ -54,6 +54,12 @@
             "indian gods",
             "mahabharat"
         ],
+        "belongs_to_collection": {
+            "id": 1310970,
+            "name": "Kalki Cinematic Universe",
+            "poster_path": null,
+            "backdrop_path": "/on8c6SMsJFj8bhwWuR9rYYVM7cO.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1058424": {
@@ -108,6 +114,7 @@
             "unknown entity",
             "dinosaurs"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1595124": {
@@ -187,6 +194,7 @@
             "mean girl",
             "sibling team up"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1458300": {
@@ -236,6 +244,7 @@
             "battle of okinawa",
             "sports drama"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1507696": {
@@ -290,6 +299,12 @@
             "military corruption",
             "corrupt military"
         ],
+        "belongs_to_collection": {
+            "id": 1507701,
+            "name": "Apocalypse Z Collection",
+            "poster_path": "/2pUaxggnRDxpStTZxnzrStvOCo1.jpg",
+            "backdrop_path": "/3uwce3JKCqosGibw4IhNmWAQTQC.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1400940": {
@@ -345,6 +360,7 @@
             "hollywood actor",
             "dc elsewhere"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "755898": {
@@ -390,6 +406,7 @@
             "online privacy",
             "war"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "70160": {
@@ -456,6 +473,12 @@
             "sympathetic",
             "futuristic world"
         ],
+        "belongs_to_collection": {
+            "id": 131635,
+            "name": "The Hunger Games Collection",
+            "poster_path": "/cEBNDEMGqvSvU0knEv9Wl3dk5kv.jpg",
+            "backdrop_path": "/Ipp7cegtub4t0mu7xaKLQkYoGc.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1339713": {
@@ -508,6 +531,7 @@
             "psychological horror",
             "cursed object"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "131631": {
@@ -562,6 +586,12 @@
             "based on young adult novel",
             "admiring"
         ],
+        "belongs_to_collection": {
+            "id": 131635,
+            "name": "The Hunger Games Collection",
+            "poster_path": "/cEBNDEMGqvSvU0knEv9Wl3dk5kv.jpg",
+            "backdrop_path": "/Ipp7cegtub4t0mu7xaKLQkYoGc.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1101412": {
@@ -605,6 +635,12 @@
             "dramatic",
             "mountain climber"
         ],
+        "belongs_to_collection": {
+            "id": 1102372,
+            "name": "Fall Collection",
+            "poster_path": "/jgccDcJCq963VhKUbzoV2Oxhirk.jpg",
+            "backdrop_path": "/irpXNMKEdYZLQAZDmKeicXdUHMG.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1288445": {
@@ -647,6 +683,7 @@
             "cargo ship",
             "framed for murder"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1294189": {
@@ -688,6 +725,7 @@
             "approving",
             "car chase"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1228834": {
@@ -731,6 +769,7 @@
             "tehran",
             "action thriller"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1084244": {
@@ -802,6 +841,12 @@
             "fiction",
             "tablet"
         ],
+        "belongs_to_collection": {
+            "id": 10194,
+            "name": "Toy Story Collection",
+            "poster_path": "/rki5qLuwb0xnnE9seehxO9TlLhW.jpg",
+            "backdrop_path": "/hApclyB9NEZEQujAVajzi5iWE4a.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1291595": {
@@ -851,6 +896,12 @@
             "supernatural horror",
             "horror"
         ],
+        "belongs_to_collection": {
+            "id": 228446,
+            "name": "Insidious Collection",
+            "poster_path": "/fct5wsWu6niDIGRIC4aWEsN5Npa.jpg",
+            "backdrop_path": "/4AqPzs4OTdhZXU5kgkfqny01pvL.jpg"
+        },
         "metadata_status": "enriched"
     },
     "27": {
@@ -923,6 +974,7 @@
             "unsimulated sex",
             "erect penis"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "129": {
@@ -975,6 +1027,7 @@
             "japanese mythology",
             "anime"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1384216": {
@@ -1032,6 +1085,7 @@
             "dogs",
             "post-apocalyptic"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "791523": {
@@ -1088,6 +1142,7 @@
             "kidnapped baby",
             "epic adventure"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1419406": {
@@ -1145,6 +1200,7 @@
             "surveillance city",
             "family stakes"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1422041": {
@@ -1201,6 +1257,7 @@
             "multiple timelines",
             "inspired by real events"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1204680": {
@@ -1255,6 +1312,7 @@
             "dramatic",
             "celebratory"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "980431": {
@@ -1305,6 +1363,7 @@
             "earnest",
             "anime inspired"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "872585": {
@@ -1369,6 +1428,7 @@
             "manhattan project",
             "los alamos"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1596275": {
@@ -1417,6 +1477,7 @@
             "female mechanic",
             "amalfi coast"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "14836": {
@@ -1484,6 +1545,7 @@
             "malevolent entity",
             "girls' adventure"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1275779": {
@@ -1531,6 +1593,7 @@
             "whistleblower",
             "conspiracy thriller"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1465063": {
@@ -1597,6 +1660,7 @@
             "art shift",
             "animesque"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "509467": {
@@ -1651,6 +1715,7 @@
             "false leads",
             "forensic clues"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "414906": {
@@ -1715,6 +1780,12 @@
             "tense",
             "gloomy"
         ],
+        "belongs_to_collection": {
+            "id": 948485,
+            "name": "The Batman Collection",
+            "poster_path": "/jauF9NsYc97khPSENLLHGXT09bg.jpg",
+            "backdrop_path": "/6IX81STHKPsSFVCN57sJ3ljwXI5.jpg"
+        },
         "metadata_status": "enriched"
     },
     "244786": {
@@ -1776,6 +1847,7 @@
             "disrespectful",
             "drummer"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "385687": {
@@ -1825,6 +1897,12 @@
             "brisk",
             "forceful"
         ],
+        "belongs_to_collection": {
+            "id": 9485,
+            "name": "The Fast and the Furious Collection",
+            "poster_path": "/zOCnMPoUxgJK1RFPfN4PcnT16gr.jpg",
+            "backdrop_path": "/z5A5W3WYJc3UVEWljSGwdjDgQ0j.jpg"
+        },
         "metadata_status": "enriched"
     },
     "210577": {
@@ -1885,6 +1963,7 @@
             "hate",
             "controlling wife"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1311031": {
@@ -1935,6 +2014,12 @@
             "taisho period",
             "trilogy"
         ],
+        "belongs_to_collection": {
+            "id": 925155,
+            "name": "Demon Slayer: Kimetsu no Yaiba Collection",
+            "poster_path": "/3exjjYTseefny9nYjSbkIblZZdK.jpg",
+            "backdrop_path": "/zOPOA1bKO4C8KmtJyNhsTSqyt1B.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1218925": {
@@ -1998,6 +2083,12 @@
             "optimistic",
             "tragic"
         ],
+        "belongs_to_collection": {
+            "id": 1544712,
+            "name": "Chainsaw Man Collection",
+            "poster_path": "/7no7pAorfhiZ7bYXoSGFb2oCH2B.jpg",
+            "backdrop_path": "/yGlfZ3RmfmosFsaofrt1TraMPw0.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1084242": {
@@ -2058,6 +2149,12 @@
             "embarrassed",
             "excited"
         ],
+        "belongs_to_collection": {
+            "id": 1084247,
+            "name": "Zootopia Collection",
+            "poster_path": "/9Cm0kU0TAcJ6MoWYKWOl2LzN70I.jpg",
+            "backdrop_path": "/uYQHCOzdCZTK1Q99KIekQqf7ESM.jpg"
+        },
         "metadata_status": "enriched"
     },
     "68718": {
@@ -2113,6 +2210,7 @@
             "mississippi",
             "appreciative"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "4935": {
@@ -2169,6 +2267,7 @@
             "magical",
             "adventure"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1377237": {
@@ -2215,6 +2314,7 @@
             "grand",
             "assertive"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1375441": {
@@ -2263,7 +2363,6 @@
             "connecticut",
             "psychological thriller",
             "historical fiction",
-            "psychotic",
             "false history",
             "usa history",
             "online predator",
@@ -2272,14 +2371,13 @@
             "2000s",
             "america",
             "reality tv",
-            "provocative",
             "television",
-            "whimsical",
             "anti white",
             "liberalism propaganda",
             "psychological family drama",
             "pro-israeli"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1286656": {
@@ -2324,6 +2422,7 @@
             "boxing",
             "meta cinema"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1226863": {
@@ -2351,8 +2450,8 @@
             "Animation"
         ],
         "directors": [
-            "Michael Jelenic",
-            "Aaron Horvath"
+            "Aaron Horvath",
+            "Michael Jelenic"
         ],
         "cast": [
             "Chris Pratt",
@@ -2386,6 +2485,12 @@
             "3d animation",
             "adoring"
         ],
+        "belongs_to_collection": {
+            "id": 1434561,
+            "name": "The Super Mario Collection",
+            "poster_path": "/jvntZuQBsvODH1YcEiIzOz4ZKFy.jpg",
+            "backdrop_path": "/mCF47RnRN8alhxCmFJzJRoEEPIe.jpg"
+        },
         "metadata_status": "enriched"
     },
     "372058": {
@@ -2445,6 +2550,7 @@
             "urban fantasy",
             "powerful"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "23398": {
@@ -2494,6 +2600,12 @@
             "woman director",
             "live action and animation"
         ],
+        "belongs_to_collection": {
+            "id": 167613,
+            "name": "Alvin and the Chipmunks Collection",
+            "poster_path": "/iNNpXUsi6tFTLT1M7U20xDMFSwk.jpg",
+            "backdrop_path": "/oLbsrl70GSwntrXxRxusfeLid0F.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1054867": {
@@ -2550,6 +2662,7 @@
             "anti-racism",
             "immigration detention center"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1543469": {
@@ -2592,6 +2705,7 @@
             "nashville, tennessee",
             "country singer"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "106646": {
@@ -2658,6 +2772,7 @@
             "based on real person",
             "financial drama"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "77": {
@@ -2725,6 +2840,7 @@
             "bold",
             "anterograde amnesia"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "360920": {
@@ -2775,6 +2891,7 @@
             "cheerful",
             "dr. seuss"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "475557": {
@@ -2832,6 +2949,12 @@
             "falling into madness",
             "anti-capitalist"
         ],
+        "belongs_to_collection": {
+            "id": 987044,
+            "name": "Joker Collection",
+            "poster_path": "/cI4Ng3oX0CEJiY3wMxcfszQZbcI.jpg",
+            "backdrop_path": "/k1YC7mFLvxX4bbD7P8lkcML0Jek.jpg"
+        },
         "metadata_status": "enriched"
     },
     "808": {
@@ -2899,6 +3022,12 @@
             "appreciative",
             "bold"
         ],
+        "belongs_to_collection": {
+            "id": 2150,
+            "name": "Shrek Collection",
+            "poster_path": "/g1Kcbi5zSelArzR5UYkxKvG6K2a.jpg",
+            "backdrop_path": "/lhsd1zCsq5UquvcNalmhuddV3tI.jpg"
+        },
         "metadata_status": "enriched"
     },
     "263115": {
@@ -2957,6 +3086,12 @@
             "life on the margin",
             "grimdark"
         ],
+        "belongs_to_collection": {
+            "id": 453993,
+            "name": "The Wolverine Collection",
+            "poster_path": "/c18HVnKTybcAUYVQd8rOcdbqwY.jpg",
+            "backdrop_path": "/1RCXCJzxCiw95qpZWaHHc4ctU1u.jpg"
+        },
         "metadata_status": "enriched"
     },
     "12": {
@@ -3018,6 +3153,12 @@
             "hopeful",
             "sympathetic"
         ],
+        "belongs_to_collection": {
+            "id": 137697,
+            "name": "Finding Nemo Collection",
+            "poster_path": "/cCovtlN16ykvyFYnzKyv3dFtceG.jpg",
+            "backdrop_path": "/yzqaKAhglTrkeOfuIXYYArf0WnA.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1401459": {
@@ -3075,6 +3216,7 @@
             "religious family",
             "social exclusion"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "138843": {
@@ -3129,6 +3271,12 @@
             "psychic vision",
             "malevolent spirit"
         ],
+        "belongs_to_collection": {
+            "id": 313086,
+            "name": "The Conjuring Collection",
+            "poster_path": "/z5VKhNSQKQyxm0co68HAkCqHnmX.jpg",
+            "backdrop_path": "/kHZaX0vuhZdbuq0WKU3BpA9WIQ0.jpg"
+        },
         "metadata_status": "enriched"
     },
     "286217": {
@@ -3185,6 +3333,7 @@
             "2030s",
             "faithful adaptation"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "77338": {
@@ -3238,6 +3387,7 @@
             "empathetic",
             "emotional"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "150540": {
@@ -3309,6 +3459,12 @@
             "hopeful",
             "amigos imaginarios"
         ],
+        "belongs_to_collection": {
+            "id": 1022790,
+            "name": "Inside Out Collection",
+            "poster_path": "/kvJqs0vm29U0xJa373wlzHb3FRh.jpg",
+            "backdrop_path": "/7hYG0v6BEErqqwnU7vWJjWgYJJp.jpg"
+        },
         "metadata_status": "enriched"
     },
     "502356": {
@@ -3336,8 +3492,8 @@
             "Animation"
         ],
         "directors": [
-            "Michael Jelenic",
-            "Aaron Horvath"
+            "Aaron Horvath",
+            "Michael Jelenic"
         ],
         "cast": [
             "Chris Pratt",
@@ -3367,6 +3523,12 @@
             "evil king",
             "adoring"
         ],
+        "belongs_to_collection": {
+            "id": 1434561,
+            "name": "The Super Mario Collection",
+            "poster_path": "/jvntZuQBsvODH1YcEiIzOz4ZKFy.jpg",
+            "backdrop_path": "/mCF47RnRN8alhxCmFJzJRoEEPIe.jpg"
+        },
         "metadata_status": "enriched"
     },
     "269149": {
@@ -3442,6 +3604,12 @@
             "cartoon fox",
             "cartoon elephant"
         ],
+        "belongs_to_collection": {
+            "id": 1084247,
+            "name": "Zootopia Collection",
+            "poster_path": "/9Cm0kU0TAcJ6MoWYKWOl2LzN70I.jpg",
+            "backdrop_path": "/uYQHCOzdCZTK1Q99KIekQqf7ESM.jpg"
+        },
         "metadata_status": "enriched"
     },
     "290098": {
@@ -3506,6 +3674,7 @@
             "commanding",
             "melodramatic"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1007757": {
@@ -3561,6 +3730,7 @@
             "enchant",
             "animal adventure"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "109445": {
@@ -3630,6 +3800,12 @@
             "enthusiastic",
             "hopeful"
         ],
+        "belongs_to_collection": {
+            "id": 386382,
+            "name": "Frozen Collection",
+            "poster_path": "/2DdKGQYzE6D7pSvvHvM9FRzTh5r.jpg",
+            "backdrop_path": "/s3vdRkK7KZFUDC8HEJo2GRKyVhW.jpg"
+        },
         "metadata_status": "enriched"
     },
     "10681": {
@@ -3694,6 +3870,7 @@
             "dystopian sci-fi",
             "space sci-fi"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "98": {
@@ -3762,6 +3939,12 @@
             "vibrant",
             "gladiador"
         ],
+        "belongs_to_collection": {
+            "id": 1069584,
+            "name": "Gladiator Collection",
+            "poster_path": "/41RyTMtScaSYJ5ZHwOrkv3NJKEv.jpg",
+            "backdrop_path": "/j36t8sTYJfxH0WDsyqL0LF0eyDT.jpg"
+        },
         "metadata_status": "enriched"
     },
     "466272": {
@@ -3823,6 +4006,12 @@
             "old hollywood",
             "absurd"
         ],
+        "belongs_to_collection": {
+            "id": 1458846,
+            "name": "Once Upon a Time... in Hollywood Collection",
+            "poster_path": "/zSFTSrkFR3LXaendVM76fzfGtTE.jpg",
+            "backdrop_path": "/sc8y1hXYMiOf0qtc7LnmYh54LBM.jpg"
+        },
         "metadata_status": "enriched"
     },
     "198663": {
@@ -3873,6 +4062,12 @@
             "labyrinth",
             "based on young adult novel"
         ],
+        "belongs_to_collection": {
+            "id": 295130,
+            "name": "The Maze Runner Collection",
+            "poster_path": "/beR71cbwXH0vySlTMPZo0GQ54Q9.jpg",
+            "backdrop_path": "/9BX8MUXmOa9i7oyTMx9OmbzkLev.jpg"
+        },
         "metadata_status": "enriched"
     },
     "803796": {
@@ -3945,6 +4140,12 @@
             "hidden secret",
             "animesque"
         ],
+        "belongs_to_collection": {
+            "id": 1738564,
+            "name": "KPop Demon Hunters Collection",
+            "poster_path": "/ryduHzH1wxhy1SLo8CsZ3JgrsOr.jpg",
+            "backdrop_path": null
+        },
         "metadata_status": "enriched"
     },
     "110415": {
@@ -4015,6 +4216,7 @@
             "conspiracy thriller",
             "into the future"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1280738": {
@@ -4065,6 +4267,7 @@
             "relentless vengeance",
             "dynamic duo"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1184918": {
@@ -4121,6 +4324,12 @@
             "3d animation",
             "woodland animals"
         ],
+        "belongs_to_collection": {
+            "id": 1370345,
+            "name": "The Wild Robot Collection",
+            "poster_path": "/vm94OwAJdVE62BnNdrkM0aAgnEi.jpg",
+            "backdrop_path": "/f6G8QPeod5ngQMs5Fe1O4LdphB7.jpg"
+        },
         "metadata_status": "enriched"
     },
     "11036": {
@@ -4173,6 +4382,7 @@
             "valentine's day",
             "romantic"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "598": {
@@ -4229,6 +4439,7 @@
             "gang rivalry",
             "cidade de deus"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "329865": {
@@ -4292,6 +4503,7 @@
             "incredulous",
             "hopeful"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "228150": {
@@ -4350,6 +4562,7 @@
             "exhilarated",
             "tanks"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "337167": {
@@ -4394,6 +4607,12 @@
             "dramatic",
             "based on fanfiction"
         ],
+        "belongs_to_collection": {
+            "id": 344830,
+            "name": "Fifty Shades Collection",
+            "poster_path": "/29sMhnMJPHsbO2XHu35iQjk4eFR.jpg",
+            "backdrop_path": "/f7F56YyMX9G6L4ffqNpA9zlG6fm.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1022789": {
@@ -4456,6 +4675,12 @@
             "enthusiastic",
             "hopeful"
         ],
+        "belongs_to_collection": {
+            "id": 1022790,
+            "name": "Inside Out Collection",
+            "poster_path": "/kvJqs0vm29U0xJa373wlzHb3FRh.jpg",
+            "backdrop_path": "/7hYG0v6BEErqqwnU7vWJjWgYJJp.jpg"
+        },
         "metadata_status": "enriched"
     },
     "891621": {
@@ -4503,6 +4728,7 @@
             "witty",
             "amused"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "493922": {
@@ -4570,6 +4796,7 @@
             "didactic",
             "commanding"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1571955": {
@@ -4621,6 +4848,7 @@
             "suspenseful",
             "exciting"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1290821": {
@@ -4677,6 +4905,7 @@
             "intense action thriller",
             "siege situation"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "82690": {
@@ -4748,6 +4977,12 @@
             "joyful",
             "based on game"
         ],
+        "belongs_to_collection": {
+            "id": 404825,
+            "name": "Wreck-It Ralph Collection",
+            "poster_path": "/bhfxa6U5Ud3Vk507YgY9nYes9c0.jpg",
+            "backdrop_path": "/8eow0LLABdSYBPIge9TOQgINfT9.jpg"
+        },
         "metadata_status": "enriched"
     },
     "158852": {
@@ -4798,6 +5033,7 @@
             "uplifting",
             "superversive"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1560520": {
@@ -4844,6 +5080,12 @@
             "masked vigilante",
             "hero's fall"
         ],
+        "belongs_to_collection": {
+            "id": 1560779,
+            "name": "Batman: Knightfall Collection",
+            "poster_path": "/4Le8pklmaVkwiVkLkroazlAnrRl.jpg",
+            "backdrop_path": null
+        },
         "metadata_status": "enriched"
     },
     "508947": {
@@ -4905,6 +5147,7 @@
             "hilarious",
             "red panda"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "14160": {
@@ -4964,6 +5207,7 @@
             "disheartening",
             "enthusiastic"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1122573": {
@@ -5011,6 +5255,7 @@
             "enthusiastic",
             "sarcastic"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "10191": {
@@ -5102,6 +5347,12 @@
             "sympathetic",
             "vibrant"
         ],
+        "belongs_to_collection": {
+            "id": 89137,
+            "name": "How to Train Your Dragon Collection",
+            "poster_path": "/jkC6nE9Wzqxt77oSxlYtgIAOzhu.jpg",
+            "backdrop_path": "/mvcfPkOvgDJG2lEAxTz0NKqoQLo.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1422": {
@@ -5164,6 +5415,7 @@
             "authoritarian",
             "frightened"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "603692": {
@@ -5222,6 +5474,12 @@
             "japan style",
             "continental hotel"
         ],
+        "belongs_to_collection": {
+            "id": 404609,
+            "name": "John Wick Collection",
+            "poster_path": "/sm7rZZivZm2NhJDucFf3gpfFdVt.jpg",
+            "backdrop_path": "/fSwYa5q2xRkBoOOjueLpkLf3N1m.jpg"
+        },
         "metadata_status": "enriched"
     },
     "20352": {
@@ -5249,8 +5507,8 @@
             "Family"
         ],
         "directors": [
-            "Chris Renaud",
-            "Pierre Coffin"
+            "Pierre Coffin",
+            "Chris Renaud"
         ],
         "cast": [
             "Steve Carell",
@@ -5284,6 +5542,12 @@
             "supervillain",
             "3d animation"
         ],
+        "belongs_to_collection": {
+            "id": 86066,
+            "name": "Despicable Me Collection",
+            "poster_path": "/xIXhIlZDRmSSfNbpN7kBCm5hg39.jpg",
+            "backdrop_path": "/37xamYKRUGCRux532lKcZdVGYuR.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1439930": {
@@ -5337,6 +5601,7 @@
             "aggressive",
             "vigilante justice"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "38700": {
@@ -5393,6 +5658,12 @@
             "reflective",
             "dramatic"
         ],
+        "belongs_to_collection": {
+            "id": 14890,
+            "name": "Bad Boys Collection",
+            "poster_path": "/iB59poJBofg1ciKlu6LzZakf11m.jpg",
+            "backdrop_path": "/r8kZJbi6UNhilLhM5WhauYELIR8.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1621552": {
@@ -5434,6 +5705,7 @@
             "based on true story",
             "fast-paced"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "866398": {
@@ -5488,6 +5760,12 @@
             "system corruption",
             "powerful elites"
         ],
+        "belongs_to_collection": {
+            "id": 1440784,
+            "name": "The Beekeeper Collection",
+            "poster_path": "/yVO4Py2gZ2yFruiscOkEyrrtXFa.jpg",
+            "backdrop_path": "/ugMAqOB83VH6VtsbgdPIPtAQeUs.jpg"
+        },
         "metadata_status": "enriched"
     },
     "6977": {
@@ -5557,6 +5835,7 @@
             "horror western",
             "faithful adaptation"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "432836": {
@@ -5604,6 +5883,7 @@
             "مقتبس من رواية أو كتاب",
             "الخرف"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1197306": {
@@ -5650,6 +5930,7 @@
             "construction worker",
             "criminal conspiracy"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1232569": {
@@ -5702,6 +5983,7 @@
             "slasher horror",
             "the twisted childhood universe (tcu)"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "12153": {
@@ -5766,6 +6048,7 @@
             "fbi operation",
             "drug bust"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "1492640": {
@@ -5811,6 +6094,7 @@
             "mk ultra",
             "biopic"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "640": {
@@ -5866,6 +6150,7 @@
             "assertive",
             "compassionate"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "324552": {
@@ -5924,6 +6209,12 @@
             "precision shooting",
             "continental hotel"
         ],
+        "belongs_to_collection": {
+            "id": 404609,
+            "name": "John Wick Collection",
+            "poster_path": "/sm7rZZivZm2NhJDucFf3gpfFdVt.jpg",
+            "backdrop_path": "/fSwYa5q2xRkBoOOjueLpkLf3N1m.jpg"
+        },
         "metadata_status": "enriched"
     },
     "541671": {
@@ -5981,6 +6272,7 @@
             "sisters",
             "brutal violence"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "9470": {
@@ -6035,6 +6327,7 @@
             "canton",
             "joyful"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "588": {
@@ -6136,6 +6429,12 @@
             "evil little girl",
             "religious fanaticism"
         ],
+        "belongs_to_collection": {
+            "id": 64748,
+            "name": "Silent Hill Collection",
+            "poster_path": "/A9uzYRu74D33lvLoTbeTxEmk09Z.jpg",
+            "backdrop_path": "/jWF319ozJUsXY6x8y4XghLoX8cD.jpg"
+        },
         "metadata_status": "enriched"
     },
     "574475": {
@@ -6192,6 +6491,12 @@
             "deadly premonition",
             "domino effect"
         ],
+        "belongs_to_collection": {
+            "id": 8864,
+            "name": "Final Destination Collection",
+            "poster_path": "/nr4MXTXK2in9gxYhFMQGni66KRJ.jpg",
+            "backdrop_path": "/y3aWOInifbGKXM34KjtcMITrZRZ.jpg"
+        },
         "metadata_status": "enriched"
     },
     "156022": {
@@ -6257,6 +6562,12 @@
             "vigilante justice",
             "callous"
         ],
+        "belongs_to_collection": {
+            "id": 523855,
+            "name": "The Equalizer Collection",
+            "poster_path": "/nDhqyPfOcVJKlBo4QxPpWmrWcOJ.jpg",
+            "backdrop_path": "/wac5llYhh0lC24yNWljrcOe4sR9.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1168190": {
@@ -6315,6 +6626,7 @@
             "strategic fighter",
             "heavy firepower"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "661374": {
@@ -6372,6 +6684,12 @@
             "covid-19",
             "offbeat"
         ],
+        "belongs_to_collection": {
+            "id": 722971,
+            "name": "Knives Out Collection",
+            "poster_path": "/pkjW3K0UDnwYWDcUR83VzfHNQA4.jpg",
+            "backdrop_path": "/G7qYINSq5xyDd0I0zn3DpAssA0.jpg"
+        },
         "metadata_status": "enriched"
     },
     "530385": {
@@ -6435,6 +6753,7 @@
             "traumatized woman",
             "violence"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "726209": {
@@ -6489,6 +6808,7 @@
             "disheartening",
             "frightened"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "176": {
@@ -6548,6 +6868,12 @@
             "splatter horror",
             "blood and gore"
         ],
+        "belongs_to_collection": {
+            "id": 656,
+            "name": "Saw Collection",
+            "poster_path": "/w0zPElyuA5q2kjdfa2FdNYeS5Io.jpg",
+            "backdrop_path": "/q6XF2qbrxdv3OwZPnXgecDRft1O.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1159559": {
@@ -6608,6 +6934,12 @@
             "horrified",
             "whodunnit"
         ],
+        "belongs_to_collection": {
+            "id": 2602,
+            "name": "Scream Collection",
+            "poster_path": "/p3EjClFy20jjT0u06dzBs4lvvhi.jpg",
+            "backdrop_path": "/fG6GzZAwtsW3v2mhB4EyQLMRjUV.jpg"
+        },
         "metadata_status": "enriched"
     },
     "270303": {
@@ -6665,6 +6997,12 @@
             "suspenseful",
             "horrified"
         ],
+        "belongs_to_collection": {
+            "id": 1198581,
+            "name": "It Follows Collection",
+            "poster_path": "/yt3pAIULJmmD8JoZzm3235hD0bq.jpg",
+            "backdrop_path": "/15kULhhtb8Fm6q3Rm2uycCH566i.jpg"
+        },
         "metadata_status": "enriched"
     },
     "1408208": {
@@ -6721,6 +7059,7 @@
             "exit 8",
             "post-credits scene"
         ],
+        "belongs_to_collection": null,
         "metadata_status": "enriched"
     },
     "9358": {
@@ -6769,6 +7108,12 @@
             "horror",
             "deaths"
         ],
+        "belongs_to_collection": {
+            "id": 8864,
+            "name": "Final Destination Collection",
+            "poster_path": "/nr4MXTXK2in9gxYhFMQGni66KRJ.jpg",
+            "backdrop_path": "/y3aWOInifbGKXM34KjtcMITrZRZ.jpg"
+        },
         "metadata_status": "enriched"
     },
     "2059": {
@@ -6845,6 +7190,12 @@
             "historical artifacts",
             "independence hall"
         ],
+        "belongs_to_collection": {
+            "id": 52984,
+            "name": "National Treasure Collection",
+            "poster_path": "/amMmIe1iWGtJpbUZzz3zs6WQNQz.jpg",
+            "backdrop_path": "/a0GLVfaDSf5GNZKK5H4FgGCD2VW.jpg"
+        },
         "metadata_status": "enriched"
     }
 }

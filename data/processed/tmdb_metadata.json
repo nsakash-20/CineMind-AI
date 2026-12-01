@@ -355,10 +355,7 @@
     "https://boxd.it/YqXW": {
         "letterboxd_title": "Stranger Things 5: The Finale",
         "letterboxd_year": 2025,
-        "status": "excluded_non_movie",
-        "metadata": null,
-        "match_method": "manual_audit",
-        "match_note": "TV series or special; excluded from movie-only Taste DNA."
+        "status": "not_found"
     },
     "https://boxd.it/Off0": {
         "letterboxd_title": "Marty Supreme",
@@ -3259,7 +3256,7 @@
     "https://boxd.it/iTx0": {
         "letterboxd_title": "A Quiet Place Part II",
         "letterboxd_year": 2020,
-        "status": "matched",
+        "status": "needs_review",
         "metadata": {
             "tmdb_id": 520763,
             "title": "A Quiet Place Part II",
@@ -3322,9 +3319,7 @@
             "production_countries": [
                 "United States"
             ]
-        },
-        "match_method": "manual_audit",
-        "match_note": "Correct film. The actual release was delayed to 2021."
+        }
     },
     "https://boxd.it/xl3U": {
         "letterboxd_title": "Chup",
@@ -3413,7 +3408,7 @@
     "https://boxd.it/HTqS": {
         "letterboxd_title": "Kill",
         "letterboxd_year": 2023,
-        "status": "matched",
+        "status": "needs_review",
         "metadata": {
             "tmdb_id": 1160018,
             "title": "KILL",
@@ -3452,9 +3447,7 @@
             "production_countries": [
                 "India"
             ]
-        },
-        "match_method": "manual_audit",
-        "match_note": "Accepted as the 2024 Indian action film; festival/release year differs."
+        }
     },
     "https://boxd.it/2a8i": {
         "letterboxd_title": "Spider-Man",

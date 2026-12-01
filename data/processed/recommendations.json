@@ -1,0 +1,891 @@
+[
+    {
+        "tmdb_id": 755898,
+        "title": "War of the Worlds",
+        "release_date": "2025-07-29",
+        "overview": "Will Radford is a top analyst for Homeland Security who tracks potential threats through a mass surveillance program, until one day an attack by an unknown entity leads him to question whether the government is hiding something from him... and from the rest of the world.",
+        "genre_ids": [
+            878,
+            53
+        ],
+        "vote_average": 4.046,
+        "vote_count": 1228,
+        "popularity": 82.2481,
+        "original_language": "en",
+        "poster_path": "/yvirUYrva23IudARHn3mMGVxWqM.jpg",
+        "genres": [
+            "Science Fiction",
+            "Thriller"
+        ],
+        "directors": [
+            "Rich Lee"
+        ],
+        "cast": [
+            "Ice Cube",
+            "Eva Longoria",
+            "Clark Gregg",
+            "Iman Benson",
+            "Henry Hunter Hall",
+            "Devon Bostick",
+            "Andrea Savage",
+            "Nicole Pulliam",
+            "Michael O'Neill",
+            "Jim Meskimen"
+        ],
+        "keywords": [
+            "government",
+            "attack",
+            "privacy",
+            "surveillance",
+            "cybersecurity",
+            "district",
+            "online privacy",
+            "war"
+        ],
+        "metadata_status": "enriched",
+        "score": 0.6655,
+        "relevance": 0.6187,
+        "novelty": 0.8095,
+        "popularity_score": 0.8006,
+        "score_breakdown": {
+            "genres": 0.7288,
+            "directors": 0.5,
+            "cast": 0.5766,
+            "keywords": 0.6085
+        },
+        "matched_features": {
+            "genres": [
+                "Thriller",
+                "Science Fiction"
+            ],
+            "directors": [],
+            "cast": [
+                "Clark Gregg"
+            ],
+            "keywords": [
+                "war"
+            ]
+        },
+        "diversity_adjusted_score": 0.6655
+    },
+    {
+        "tmdb_id": 1595124,
+        "title": "Steps",
+        "release_date": "2026-11-20",
+        "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
+        "genre_ids": [
+            16,
+            10751,
+            35,
+            12,
+            14
+        ],
+        "vote_average": 7.159,
+        "vote_count": 148,
+        "popularity": 111.356,
+        "original_language": "en",
+        "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+        "genres": [
+            "Animation",
+            "Family",
+            "Comedy",
+            "Adventure",
+            "Fantasy"
+        ],
+        "directors": [
+            "Alyce Tzue",
+            "John Ripa"
+        ],
+        "cast": [
+            "Ali Wong",
+            "Amanda Seyfried",
+            "Stephanie Hsu",
+            "Nikki Glaser",
+            "Daniel Radcliffe",
+            "Young Mazino",
+            "Peter Dinklage",
+            "Bette Midler",
+            "Luis Martinez",
+            "Gwendoline Yeo"
+        ],
+        "keywords": [
+            "snake",
+            "magic",
+            "rebel",
+            "prince",
+            "musical",
+            "stepmother",
+            "troll",
+            "based on fairy tale",
+            "woman director",
+            "stepsister",
+            "fairy godmother",
+            "fractured fairy tale",
+            "snake lady",
+            "daffodil",
+            "re-imagining",
+            "beautiful princess",
+            "troublemaker",
+            "sister sister relationship",
+            "asian",
+            "frog",
+            "sisters",
+            "cinderella",
+            "fiction",
+            "lighthearted",
+            "fantasy",
+            "comedy",
+            "adventure",
+            "evil stepsister",
+            "whimsical",
+            "fairytale",
+            "princesses",
+            "boy crazy",
+            "happily ever after",
+            "mean girl",
+            "sibling team up"
+        ],
+        "metadata_status": "enriched",
+        "score": 0.6472,
+        "relevance": 0.6066,
+        "novelty": 0.7115,
+        "popularity_score": 0.8549,
+        "score_breakdown": {
+            "genres": 0.7131,
+            "directors": 0.5,
+            "cast": 0.5503,
+            "keywords": 0.5978
+        },
+        "matched_features": {
+            "genres": [
+                "Fantasy",
+                "Adventure",
+                "Comedy",
+                "Family",
+                "Animation"
+            ],
+            "directors": [],
+            "cast": [
+                "Stephanie Hsu",
+                "Amanda Seyfried"
+            ],
+            "keywords": [
+                "musical",
+                "lighthearted",
+                "fantasy",
+                "woman director",
+                "whimsical",
+                "sister sister relationship",
+                "troll",
+                "magic"
+            ]
+        },
+        "diversity_adjusted_score": 0.6472
+    },
+    {
+        "tmdb_id": 1458300,
+        "title": "The Mosquito Bowl",
+        "release_date": "2026-10-29",
+        "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+        "genre_ids": [
+            10752,
+            18
+        ],
+        "vote_average": 7.483,
+        "vote_count": 120,
+        "popularity": 106.6626,
+        "original_language": "en",
+        "poster_path": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+        "genres": [
+            "War",
+            "Drama"
+        ],
+        "directors": [
+            "Peter Berg"
+        ],
+        "cast": [
+            "Nicholas Galitzine",
+            "Bill Skarsgård",
+            "Ray Nicholson",
+            "Tom Francis",
+            "Brent Comer",
+            "Jack Ingram",
+            "Ella Newton",
+            "Peter Berg",
+            "Dominic Bogart",
+            "Lola Bond"
+        ],
+        "keywords": [
+            "based on novel or book",
+            "american football",
+            "world war ii",
+            "pearl harbor",
+            "marine corps",
+            "based on true story",
+            "okinawa",
+            "historical drama",
+            "1940s",
+            "college american football",
+            "battle of okinawa",
+            "sports drama"
+        ],
+        "metadata_status": "enriched",
+        "score": 0.6465,
+        "relevance": 0.6291,
+        "novelty": 0.6,
+        "popularity_score": 0.8472,
+        "score_breakdown": {
+            "genres": 0.7332,
+            "directors": 0.5,
+            "cast": 0.5878,
+            "keywords": 0.6371
+        },
+        "matched_features": {
+            "genres": [
+                "Drama",
+                "War"
+            ],
+            "directors": [],
+            "cast": [
+                "Bill Skarsgård",
+                "Nicholas Galitzine"
+            ],
+            "keywords": [
+                "battle of okinawa",
+                "based on novel or book",
+                "world war ii",
+                "based on true story",
+                "1940s",
+                "okinawa"
+            ]
+        },
+        "diversity_adjusted_score": 0.6465
+    },
+    {
+        "tmdb_id": 1058424,
+        "title": "Hope",
+        "release_date": "2026-07-15",
+        "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+        "genre_ids": [
+            878,
+            9648,
+            28
+        ],
+        "vote_average": 6.9,
+        "vote_count": 815,
+        "popularity": 129.8334,
+        "original_language": "ko",
+        "poster_path": "/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+        "genres": [
+            "Science Fiction",
+            "Mystery",
+            "Action"
+        ],
+        "directors": [
+            "Na Hong-jin"
+        ],
+        "cast": [
+            "Hwang Jung-min",
+            "Zo In-sung",
+            "Hoyeon",
+            "Alicia Vikander",
+            "Michael Fassbender",
+            "Taylor Russell",
+            "Cameron Britton",
+            "Lee Sang-hee",
+            "Um Mun-suk",
+            "Im Hyun-sik"
+        ],
+        "keywords": [
+            "supernatural",
+            "horse",
+            "shootout",
+            "police officer",
+            "duringcreditsstinger",
+            "hunted",
+            "police shootout",
+            "remote village",
+            "aliens",
+            "20th century",
+            "horror",
+            "fight for survival",
+            "chasing",
+            "unknown entity",
+            "dinosaurs"
+        ],
+        "metadata_status": "enriched",
+        "score": 0.6648,
+        "relevance": 0.6239,
+        "novelty": 0.7241,
+        "popularity_score": 0.8825,
+        "score_breakdown": {
+            "genres": 0.7276,
+            "directors": 0.5,
+            "cast": 0.6683,
+            "keywords": 0.5759
+        },
+        "matched_features": {
+            "genres": [
+                "Action",
+                "Mystery",
+                "Science Fiction"
+            ],
+            "directors": [],
+            "cast": [
+                "Michael Fassbender"
+            ],
+            "keywords": [
+                "duringcreditsstinger",
+                "shootout",
+                "supernatural"
+            ]
+        },
+        "diversity_adjusted_score": 0.6348
+    },
+    {
+        "tmdb_id": 77,
+        "title": "Memento",
+        "release_date": "2000-10-11",
+        "overview": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why.",
+        "genre_ids": [
+            9648,
+            53
+        ],
+        "vote_average": 8.175,
+        "vote_count": 17126,
+        "popularity": 27.9385,
+        "original_language": "en",
+        "poster_path": "/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
+        "genres": [
+            "Mystery",
+            "Thriller"
+        ],
+        "directors": [
+            "Christopher Nolan"
+        ],
+        "cast": [
+            "Guy Pearce",
+            "Carrie-Anne Moss",
+            "Joe Pantoliano",
+            "Mark Boone Junior",
+            "Russ Fega",
+            "Jorja Fox",
+            "Stephen Tobolowsky",
+            "Harriet Sansom Harris",
+            "Thomas Lennon",
+            "Callum Keith Rennie"
+        ],
+        "keywords": [
+            "drug dealer",
+            "amnesia",
+            "insulin",
+            "tattoo",
+            "waitress",
+            "motel",
+            "manipulation",
+            "flashback",
+            "confusion",
+            "revenge",
+            "murder",
+            "memory loss",
+            "memory",
+            "psychological thriller",
+            "whodunit",
+            "los angeles, california",
+            "polaroid",
+            "insurance investigator",
+            "based on short story",
+            "nonlinear timeline",
+            "mourning",
+            "phone call",
+            "paranoid",
+            "neo-noir",
+            "somber",
+            "reverse chronology",
+            "awestruck",
+            "bewildered",
+            "bold",
+            "anterograde amnesia"
+        ],
+        "metadata_status": "enriched",
+        "score": 0.6585,
+        "relevance": 0.713,
+        "novelty": 0.4186,
+        "popularity_score": 0.6093,
+        "score_breakdown": {
+            "genres": 0.7411,
+            "directors": 0.8287,
+            "cast": 0.5753,
+            "keywords": 0.6406
+        },
+        "matched_features": {
+            "genres": [
+                "Thriller",
+                "Mystery"
+            ],
+            "directors": [
+                "Christopher Nolan"
+            ],
+            "cast": [
+                "Carrie-Anne Moss",
+                "Joe Pantoliano",
+                "Mark Boone Junior",
+                "Thomas Lennon"
+            ],
+            "keywords": [
+                "awestruck",
+                "memory",
+                "flashback",
+                "whodunit",
+                "psychological thriller",
+                "waitress",
+                "manipulation",
+                "neo-noir",
+                "amnesia",
+                "based on short story",
+                "bold",
+                "los angeles, california",
+                "bewildered",
+                "murder",
+                "revenge",
+                "memory loss",
+                "nonlinear timeline",
+                "drug dealer"
+            ]
+        },
+        "diversity_adjusted_score": 0.6185
+    },
+    {
+        "tmdb_id": 12153,
+        "title": "White Chicks",
+        "release_date": "2004-06-23",
+        "overview": "Two FBI agent brothers, Marcus and Kevin Copeland, accidentally foil a drug bust. To avoid being fired they accept a mission escorting a pair of socialites to the Hamptons--but when the girls are disfigured in a car accident, they refuse to go. Left without options, Marcus and Kevin decide to pose as the sisters, transforming themselves from black men into rich white women.",
+        "genre_ids": [
+            35,
+            80
+        ],
+        "vote_average": 6.964,
+        "vote_count": 4873,
+        "popularity": 17.667,
+        "original_language": "en",
+        "poster_path": "/aHTUpo45qy9QYIOnVITGGqLoVcA.jpg",
+        "genres": [
+            "Comedy",
+            "Crime"
+        ],
+        "directors": [
+            "Keenen Ivory Wayans"
+        ],
+        "cast": [
+            "Shawn Wayans",
+            "Marlon Wayans",
+            "Frankie Faison",
+            "Terry Crews",
+            "Faune Chambers Watkins",
+            "Rochelle Aytes",
+            "John Heard",
+            "Lochlyn Munro",
+            "Busy Philipps",
+            "Jennifer Carpenter"
+        ],
+        "keywords": [
+            "undercover",
+            "kidnapping",
+            "fbi",
+            "auction",
+            "nightclub",
+            "sleepover",
+            "cross dressing",
+            "car accident",
+            "shopping",
+            "news reporter",
+            "impersonation",
+            "burlesque",
+            "high society",
+            "fashion show",
+            "buddy cop",
+            "basketball player",
+            "socialite party",
+            "dance-off",
+            "hamptons",
+            "jealous wife",
+            "dumb blonde",
+            "brothers",
+            "absurd",
+            "cheerful",
+            "runway",
+            "fbi operation",
+            "drug bust"
+        ],
+        "metadata_status": "enriched",
+        "score": 0.6287,
+        "relevance": 0.6177,
+        "novelty": 0.75,
+        "popularity_score": 0.5299,
+        "score_breakdown": {
+            "genres": 0.733,
+            "directors": 0.5,
+            "cast": 0.5704,
+            "keywords": 0.6022
+        },
+        "matched_features": {
+            "genres": [
+                "Crime",
+                "Comedy"
+            ],
+            "directors": [],
+            "cast": [
+                "Marlon Wayans"
+            ],
+            "keywords": [
+                "burlesque",
+                "kidnapping",
+                "fbi",
+                "undercover",
+                "brothers",
+                "cheerful",
+                "absurd"
+            ]
+        },
+        "diversity_adjusted_score": 0.6087
+    },
+    {
+        "tmdb_id": 466272,
+        "title": "Once Upon a Time in... Hollywood",
+        "release_date": "2019-07-24",
+        "overview": "Los Angeles, 1969. TV star Rick Dalton, a struggling actor specializing in westerns, and stuntman Cliff Booth, his best friend, try to survive in a constantly changing movie industry. Dalton is the neighbor of the young and promising actress and model Sharon Tate, who has just married the prestigious Polish director Roman Polanski…",
+        "genre_ids": [
+            35,
+            18,
+            53
+        ],
+        "vote_average": 7.4,
+        "vote_count": 15642,
+        "popularity": 24.0675,
+        "original_language": "en",
+        "poster_path": "/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg",
+        "genres": [
+            "Comedy",
+            "Drama",
+            "Thriller"
+        ],
+        "directors": [
+            "Quentin Tarantino"
+        ],
+        "cast": [
+            "Leonardo DiCaprio",
+            "Brad Pitt",
+            "Margot Robbie",
+            "Emile Hirsch",
+            "Margaret Qualley",
+            "Timothy Olyphant",
+            "Julia Butters",
+            "Austin Butler",
+            "Dakota Fanning",
+            "Bruce Dern"
+        ],
+        "keywords": [
+            "movie business",
+            "male friendship",
+            "cult",
+            "based on true story",
+            "celebrity",
+            "fame",
+            "hollywood",
+            "los angeles, california",
+            "historical fiction",
+            "period drama",
+            "buddy",
+            "filmmaking",
+            "struggling actor",
+            "satanic cult",
+            "revisionist history",
+            "duringcreditsstinger",
+            "western filmmaking",
+            "manson family murders",
+            "1960s",
+            "stunt double",
+            "old hollywood",
+            "absurd"
+        ],
+        "metadata_status": "enriched",
+        "score": 0.6374,
+        "relevance": 0.6777,
+        "novelty": 0.4722,
+        "popularity_score": 0.5833,
+        "score_breakdown": {
+            "genres": 0.7395,
+            "directors": 0.7035,
+            "cast": 0.615,
+            "keywords": 0.603
+        },
+        "matched_features": {
+            "genres": [
+                "Drama",
+                "Comedy",
+                "Thriller"
+            ],
+            "directors": [
+                "Quentin Tarantino"
+            ],
+            "cast": [
+                "Leonardo DiCaprio",
+                "Brad Pitt",
+                "Margaret Qualley"
+            ],
+            "keywords": [
+                "fame",
+                "buddy",
+                "hollywood",
+                "duringcreditsstinger",
+                "historical fiction",
+                "los angeles, california",
+                "period drama",
+                "based on true story",
+                "absurd",
+                "filmmaking",
+                "1960s"
+            ]
+        },
+        "diversity_adjusted_score": 0.6074
+    },
+    {
+        "tmdb_id": 1290821,
+        "title": "Shelter",
+        "release_date": "2026-01-28",
+        "overview": "A man living in self-imposed exile on a remote island rescues a young girl from a violent storm, setting off a chain of events that forces him out of seclusion to protect her from enemies tied to his past.",
+        "genre_ids": [
+            28,
+            80,
+            53
+        ],
+        "vote_average": 7.678,
+        "vote_count": 2071,
+        "popularity": 21.6664,
+        "original_language": "en",
+        "poster_path": "/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg",
+        "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+        ],
+        "directors": [
+            "Ric Roman Waugh"
+        ],
+        "cast": [
+            "Jason Statham",
+            "Bodhi Rae Breathnach",
+            "Naomi Ackie",
+            "Daniel Mays",
+            "Harriet Walter",
+            "Bill Nighy",
+            "Michael Shaeffer",
+            "Anna Crilly",
+            "Eugenia Caruso",
+            "Céline Buckens"
+        ],
+        "keywords": [
+            "home invasion",
+            "mysterious girl",
+            "ghosts of the past",
+            "isolated island",
+            "child protection",
+            "audacious",
+            "solitary life",
+            "hidden secret",
+            "close‑quarters combat",
+            "dangerous escalation",
+            "storm rescue",
+            "unexpected threat",
+            "violent assault",
+            "protective instinct",
+            "lone protector",
+            "intense action thriller",
+            "siege situation"
+        ],
+        "metadata_status": "enriched",
+        "score": 0.6365,
+        "relevance": 0.5991,
+        "novelty": 0.871,
+        "popularity_score": 0.5651,
+        "score_breakdown": {
+            "genres": 0.7307,
+            "directors": 0.5,
+            "cast": 0.5,
+            "keywords": 0.5733
+        },
+        "matched_features": {
+            "genres": [
+                "Crime",
+                "Action",
+                "Thriller"
+            ],
+            "directors": [],
+            "cast": [],
+            "keywords": [
+                "audacious"
+            ]
+        },
+        "diversity_adjusted_score": 0.6065
+    },
+    {
+        "tmdb_id": 68718,
+        "title": "Django Unchained",
+        "release_date": "2012-12-25",
+        "overview": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+        "genre_ids": [
+            18,
+            37
+        ],
+        "vote_average": 8.194,
+        "vote_count": 29065,
+        "popularity": 32.5166,
+        "original_language": "en",
+        "poster_path": "/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg",
+        "genres": [
+            "Drama",
+            "Western"
+        ],
+        "directors": [
+            "Quentin Tarantino"
+        ],
+        "cast": [
+            "Jamie Foxx",
+            "Christoph Waltz",
+            "Leonardo DiCaprio",
+            "Kerry Washington",
+            "Samuel L. Jackson",
+            "Walton Goggins",
+            "Dennis Christopher",
+            "James Remar",
+            "David Steen",
+            "Dana Gourrier"
+        ],
+        "keywords": [
+            "rescue",
+            "friendship",
+            "bounty hunter",
+            "ku klux klan",
+            "texas",
+            "slavery",
+            "plantation",
+            "revenge",
+            "racism",
+            "slave trade",
+            "aftercreditsstinger",
+            "black slave",
+            "19th century",
+            "white supremacy",
+            "deep south",
+            "old west",
+            "mississippi",
+            "appreciative"
+        ],
+        "metadata_status": "enriched",
+        "score": 0.645,
+        "relevance": 0.6849,
+        "novelty": 0.4516,
+        "popularity_score": 0.6359,
+        "score_breakdown": {
+            "genres": 0.7575,
+            "directors": 0.7035,
+            "cast": 0.6209,
+            "keywords": 0.6031
+        },
+        "matched_features": {
+            "genres": [
+                "Drama"
+            ],
+            "directors": [
+                "Quentin Tarantino"
+            ],
+            "cast": [
+                "Leonardo DiCaprio",
+                "Christoph Waltz",
+                "Jamie Foxx",
+                "Walton Goggins",
+                "Samuel L. Jackson"
+            ],
+            "keywords": [
+                "appreciative",
+                "friendship",
+                "19th century",
+                "mississippi",
+                "revenge",
+                "racism",
+                "aftercreditsstinger",
+                "bounty hunter",
+                "rescue",
+                "ku klux klan"
+            ]
+        },
+        "diversity_adjusted_score": 0.605
+    },
+    {
+        "tmdb_id": 1101412,
+        "title": "Fall 2: Deadpoint",
+        "release_date": "2026-09-01",
+        "overview": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival.",
+        "genre_ids": [
+            53
+        ],
+        "vote_average": 7.2,
+        "vote_count": 924,
+        "popularity": 60.016,
+        "original_language": "en",
+        "poster_path": "/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
+        "genres": [
+            "Thriller"
+        ],
+        "directors": [
+            "Michael Spierig",
+            "Peter Spierig"
+        ],
+        "cast": [
+            "Harriet Slater",
+            "Arsema Thomas",
+            "Tom Brittney",
+            "Virginia Gardner",
+            "Sahajak Boonthanakit",
+            "Grace Caroline Currey",
+            "Korakod Yensuk",
+            "Jordan Coleman",
+            "Maryna Bennett",
+            "Noen Perez"
+        ],
+        "keywords": [
+            "sequel",
+            "rock climbing",
+            "sport climbing",
+            "climb",
+            "cautionary",
+            "dramatic",
+            "mountain climber"
+        ],
+        "metadata_status": "enriched",
+        "score": 0.6583,
+        "relevance": 0.6185,
+        "novelty": 0.8,
+        "popularity_score": 0.7443,
+        "score_breakdown": {
+            "genres": 0.736,
+            "directors": 0.5,
+            "cast": 0.5549,
+            "keywords": 0.6107
+        },
+        "matched_features": {
+            "genres": [
+                "Thriller"
+            ],
+            "directors": [],
+            "cast": [
+                "Grace Caroline Currey"
+            ],
+            "keywords": [
+                "dramatic",
+                "sequel"
+            ]
+        },
+        "diversity_adjusted_score": 0.5983
+    }
+]

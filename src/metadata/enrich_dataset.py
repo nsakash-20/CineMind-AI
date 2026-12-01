@@ -104,8 +104,11 @@ def main():
             "matched",
             "needs_review"
         }:
-            print(f"[{index}/{total}] Cached: {title}")
-            continue
+            metadata = existing.get("metadata", {})
+
+            if "belongs_to_collection" in metadata:
+                print(f"[{index}/{total}] Cached: {title}")
+                continue
 
         print(f"\n[{index}/{total}] Processing: {title} ({year})")
 

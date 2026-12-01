@@ -137,7 +137,7 @@ class TMDBClient:
 
         return self.request(
             f"movie/{tmdb_id}",
-            {"append_to_response": "credits,keywords"}
+            params={"append_to_response": "credits,keywords"}
         )
 
     def enrich_movie(self, title, year=None):
@@ -152,7 +152,10 @@ class TMDBClient:
 
         if cache_file.exists():
             with open(cache_file, "r", encoding="utf-8") as file:
-                return json.load(file)
+                cached_data = json.load(file)
+
+            if "belongs_to_collection" in cached_data:
+                return cached_data
 
         result = self.search_movie(title, year)
 
@@ -195,6 +198,7 @@ class TMDBClient:
             "keywords": keywords,
             "overview": details.get("overview"),
             "original_language": details.get("original_language"),
+            "belongs_to_collection": details.get("belongs_to_collection"),
             "production_countries": [
                 country["name"]
                 for country in details.get("production_countries", [])
