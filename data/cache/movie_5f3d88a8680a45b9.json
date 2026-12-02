@@ -43,6 +43,12 @@
     ],
     "overview": "Captured by smugglers when he was just a hatchling, a macaw named Blu never learned to fly and lives a happily domesticated life in Minnesota with his human friend, Linda. Blu is thought to be the last of his kind, but when word comes that Jewel, a lone female, lives in Rio de Janeiro, Blu and Linda go to meet her. Animal smugglers kidnap Blu and Jewel, but the pair soon escape and begin a perilous adventure back to freedom -- and Linda.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 229932,
+        "name": "Rio Collection",
+        "poster_path": "/vitohTkfkqhDn90rHfrlWHi3pP1.jpg",
+        "backdrop_path": "/kiugUedTheHifkqWyD55IF6I5Zp.jpg"
+    },
     "production_countries": [
         "United States"
     ]

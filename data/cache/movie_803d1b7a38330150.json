@@ -28,6 +28,12 @@
     ],
     "overview": "Set in the town of Chanderi, Stree is based on the urban legend of Nale Ba that went viral in Karnataka in the 1990s, and features Shraddha Kapoor and Rajkummar Rao in pivotal roles.",
     "original_language": "hi",
+    "belongs_to_collection": {
+        "id": 1639816,
+        "name": "Stree Collection",
+        "poster_path": "/tmadiOX8ouEpT7JxYLwzUzX6IS3.jpg",
+        "backdrop_path": null
+    },
     "production_countries": [
         "India"
     ]

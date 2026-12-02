@@ -33,6 +33,12 @@
     ],
     "overview": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 618529,
+        "name": "Doctor Strange Collection",
+        "poster_path": "/bm7UlW3ctMJAvD6NNXrCDdRyyKn.jpg",
+        "backdrop_path": "/t7Xl8fNVuETzrbpmf6dGosjIHPN.jpg"
+    },
     "production_countries": [
         "United States"
     ]

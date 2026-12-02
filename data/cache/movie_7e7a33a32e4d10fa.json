@@ -44,6 +44,12 @@
     ],
     "overview": "As the gang return to Jumanji to rescue one of their own, they discover that nothing is as they expect. The players will have to brave parts unknown and unexplored in order to escape the world’s most dangerous game.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 495527,
+        "name": "Jumanji Collection",
+        "poster_path": "/AetcZzB9dcbzEWmnvvTF74HjCOU.jpg",
+        "backdrop_path": "/lk1rUYIZZ8yBIfkPhr0Llwdda28.jpg"
+    },
     "production_countries": [
         "United States"
     ]

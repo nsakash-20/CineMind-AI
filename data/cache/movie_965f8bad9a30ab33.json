@@ -32,6 +32,12 @@
     ],
     "overview": "A botched store robbery places Wonder Woman in a global battle against a powerful and mysterious ancient force that puts her powers in jeopardy.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 468552,
+        "name": "Wonder Woman Collection",
+        "poster_path": "/8AQRfTuTHeFTddZN4IUAqprN8Od.jpg",
+        "backdrop_path": "/n9KlvCOBFDmSyw3BgNrkUkxMFva.jpg"
+    },
     "production_countries": [
         "United States"
     ]

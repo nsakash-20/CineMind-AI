@@ -41,6 +41,12 @@
     ],
     "overview": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 931431,
+        "name": "Mortal Kombat (Reboot) Collection",
+        "poster_path": "/fzMBv3Bu8sWdsCQJbtF0XhY4Q2X.jpg",
+        "backdrop_path": "/hq4SfEXIXaukxNGf5VgXgGb3UG4.jpg"
+    },
     "production_countries": [
         "United States"
     ]

@@ -57,6 +57,12 @@
     ],
     "overview": "Following the events at home, the Abbott family now face the terrors of the outside world. Forced to venture into the unknown, they realize that the creatures that hunt by sound are not the only threats that lurk beyond the sand path.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 521226,
+        "name": "A Quiet Place Collection",
+        "poster_path": "/7WkFgOFJ6kKpqfEUo78zS3gjDlm.jpg",
+        "backdrop_path": "/aYIWZ8SmnZt6rDCuIvXzzcnxjWC.jpg"
+    },
     "production_countries": [
         "United States"
     ]

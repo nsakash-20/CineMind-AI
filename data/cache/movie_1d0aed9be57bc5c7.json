@@ -44,6 +44,12 @@
     ],
     "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 263,
+        "name": "The Dark Knight Collection",
+        "poster_path": "/l4T8JVwircGZlZuSl29U3TS9mpl.jpg",
+        "backdrop_path": "/xyhrCEdB4XRkelfVsqXeUZ6rLHi.jpg"
+    },
     "production_countries": [
         "United Kingdom",
         "United States"

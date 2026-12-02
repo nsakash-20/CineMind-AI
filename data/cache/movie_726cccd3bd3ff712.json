@@ -42,6 +42,12 @@
     ],
     "overview": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 556,
+        "name": "Spider-Man Collection",
+        "poster_path": "/bp5PqLa06QA1LsELA1SsKZ008H7.jpg",
+        "backdrop_path": "/waZqriYTuBE3WqXI3SDGi3kfDQE.jpg"
+    },
     "production_countries": [
         "United States"
     ]

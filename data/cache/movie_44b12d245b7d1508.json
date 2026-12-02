@@ -41,10 +41,16 @@
         "personification",
         "3d animation",
         "rivals",
-        "rivals to friends"
+        "enemies to friends"
     ],
     "overview": "A look at the relationship between Mike and Sulley during their days at Monsters University — when they weren't necessarily the best of friends.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 137696,
+        "name": "Monsters, Inc. Collection",
+        "poster_path": "/4Cp0L58Rg1bSJSsT6uw7OuU4nYc.jpg",
+        "backdrop_path": "/x4Mq7gDRhbqDjw4SkemLvd1yzF3.jpg"
+    },
     "production_countries": [
         "United States"
     ]

@@ -51,6 +51,12 @@
     ],
     "overview": "Four misfits find themselves struggling with ordinary problems when they are suddenly pulled through a mysterious portal into the Overworld: a bizarre, cubic wonderland that thrives on imagination. To get back home, they'll have to master this world while embarking on a magical quest with an unexpected, expert crafter, Steve.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 1461530,
+        "name": "Minecraft Movie Collection",
+        "poster_path": "/8jMQ2sVZ1RRiYSpcb7Yommo7V4r.jpg",
+        "backdrop_path": "/gvR8XaxV3wZlh1LKpReAjaTWhA2.jpg"
+    },
     "production_countries": [
         "Sweden",
         "United States"

@@ -32,6 +32,12 @@
     ],
     "overview": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 448150,
+        "name": "Deadpool Collection",
+        "poster_path": "/30c5jO7YEXuF8KiWXLg9m28GWDA.jpg",
+        "backdrop_path": "/dTq7mGyAR5eAydR532feWfjJjzm.jpg"
+    },
     "production_countries": [
         "United States"
     ]

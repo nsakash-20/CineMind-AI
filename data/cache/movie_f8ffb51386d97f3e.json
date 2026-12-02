@@ -35,6 +35,12 @@
     ],
     "overview": "Thor fights to restore order across the cosmos… but an ancient race led by the vengeful Malekith returns to plunge the universe back into darkness. Faced with an enemy that even Odin and Asgard cannot withstand, Thor must embark on his most perilous and personal journey yet, one that will reunite him with Jane Foster and force him to sacrifice everything to save us all.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 131296,
+        "name": "Thor Collection",
+        "poster_path": "/1fGblAmaE2wU6ts2A83eWBgkmHs.jpg",
+        "backdrop_path": "/3KL8UNKFWgIKXzLHjwY0uwgjzYl.jpg"
+    },
     "production_countries": [
         "United States"
     ]

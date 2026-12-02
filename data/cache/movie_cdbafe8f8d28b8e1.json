@@ -8,8 +8,8 @@
         "Action"
     ],
     "directors": [
-        "Joe Russo",
-        "Anthony Russo"
+        "Anthony Russo",
+        "Joe Russo"
     ],
     "cast": [
         "Robert Downey Jr.",
@@ -40,6 +40,12 @@
     ],
     "overview": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 86311,
+        "name": "The Avengers Collection",
+        "poster_path": "/yFSIUVTCvgYrpalUktulvk3Gi5Y.jpg",
+        "backdrop_path": "/2UNUv4NJdC36E5myDHACBJ99EwL.jpg"
+    },
     "production_countries": [
         "United States"
     ]

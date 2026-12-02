@@ -43,6 +43,12 @@
     ],
     "overview": "Peter Quill, still reeling from the loss of Gamora, must rally his team around him to defend the universe along with protecting one of their own. A mission that, if not completed successfully, could quite possibly lead to the end of the Guardians as we know them.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 284433,
+        "name": "Guardians of the Galaxy Collection",
+        "poster_path": "/kFWLxUwcSpiLzszZbxUIZT9g6WR.jpg",
+        "backdrop_path": "/sxyF4lVkEvOLVzr8jOF5K5nrMh3.jpg"
+    },
     "production_countries": [
         "United States"
     ]

@@ -3,9 +3,9 @@
     "title": "Ramayana: Rise of a Legend",
     "release_date": "2026-11-05",
     "genres": [
-        "Fantasy",
         "Action",
-        "Adventure"
+        "Adventure",
+        "Drama"
     ],
     "directors": [
         "Nitesh Tiwari"
@@ -33,6 +33,12 @@
     ],
     "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
     "original_language": "hi",
+    "belongs_to_collection": {
+        "id": 1389156,
+        "name": "World of Ramayana",
+        "poster_path": null,
+        "backdrop_path": null
+    },
     "production_countries": [
         "India",
         "United Kingdom"

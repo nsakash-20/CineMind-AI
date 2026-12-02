@@ -1,8 +1,7 @@
 {
-    "total_records": 238,
-    "matched": 227,
-    "excluded_non_movie": 11,
-    "needs_review": 0,
-    "not_found": 0,
+    "total_watched": 238,
+    "matched": 224,
+    "needs_review": 8,
+    "not_found": 6,
     "errors": 0
 }

@@ -39,6 +39,12 @@
     ],
     "overview": "An assassin is shot by her ruthless employer, Bill, and other members of their assassination circle – but she lives to plot her vengeance.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 2883,
+        "name": "Kill Bill Collection",
+        "poster_path": "/tf1nUtw3LJGUGv1EFFi23iz6ngr.jpg",
+        "backdrop_path": "/voSMLsbi3f0YMGuC8DvflOEB3lo.jpg"
+    },
     "production_countries": [
         "United States"
     ]

@@ -39,6 +39,12 @@
     ],
     "overview": "Dory is reunited with her friends Nemo and Marlin in the search for answers about her past. What can she remember? Who are her parents? And where did she learn to speak Whale?",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 137697,
+        "name": "Finding Nemo Collection",
+        "poster_path": "/cCovtlN16ykvyFYnzKyv3dFtceG.jpg",
+        "backdrop_path": "/yzqaKAhglTrkeOfuIXYYArf0WnA.jpg"
+    },
     "production_countries": [
         "United States"
     ]

@@ -39,6 +39,12 @@
     ],
     "overview": "Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team—and mentor a young hotshot driver—while chasing one more chance at glory.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 1633433,
+        "name": "F1 Collection",
+        "poster_path": "/y2ZJCAxjrku2FC36nRWJnVbDeaM.jpg",
+        "backdrop_path": null
+    },
     "production_countries": [
         "United States"
     ]

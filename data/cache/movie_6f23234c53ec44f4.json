@@ -54,6 +54,12 @@
     ],
     "overview": "In the 22nd century, a paraplegic Marine is dispatched to the moon Pandora on a unique mission, but becomes torn between following orders and protecting an alien civilization.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 87096,
+        "name": "Avatar Collection",
+        "poster_path": "/3C5brXxnBxfkeKWwA1Fh4xvy4wr.jpg",
+        "backdrop_path": "/4uwX70EzaWVcGUXMtXPoexlNAff.jpg"
+    },
     "production_countries": [
         "United States",
         "United Kingdom"

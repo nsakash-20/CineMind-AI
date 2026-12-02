@@ -37,6 +37,12 @@
     ],
     "overview": "When renowned crime novelist Harlan Thrombey is found dead at his estate just after his 85th birthday, the inquisitive and debonair Detective Benoit Blanc is mysteriously enlisted to investigate. From Harlan's dysfunctional family to his devoted staff, Blanc sifts through a web of red herrings and self-serving lies to uncover the truth behind Harlan's untimely death.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 722971,
+        "name": "Knives Out Collection",
+        "poster_path": "/pkjW3K0UDnwYWDcUR83VzfHNQA4.jpg",
+        "backdrop_path": "/G7qYINSq5xyDd0I0zn3DpAssA0.jpg"
+    },
     "production_countries": [
         "United States"
     ]

@@ -40,6 +40,12 @@
     ],
     "overview": "After his career is destroyed, a brilliant but arrogant surgeon gets a new lease on life when a sorcerer takes him under her wing and trains him to defend the world against evil.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 618529,
+        "name": "Doctor Strange Collection",
+        "poster_path": "/bm7UlW3ctMJAvD6NNXrCDdRyyKn.jpg",
+        "backdrop_path": "/t7Xl8fNVuETzrbpmf6dGosjIHPN.jpg"
+    },
     "production_countries": [
         "United States"
     ]

@@ -46,6 +46,12 @@
     ],
     "overview": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 1540907,
+        "name": "Superman (DCU) Collection",
+        "poster_path": "/xYbumhiT1vk6t5X8rI9hxneRJka.jpg",
+        "backdrop_path": "/r2qGBDJCX5zWo7SKRm21OSCktCN.jpg"
+    },
     "production_countries": [
         "United States"
     ]

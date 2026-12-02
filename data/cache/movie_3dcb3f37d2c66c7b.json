@@ -29,10 +29,17 @@
         "superhuman",
         "school",
         "super power",
-        "discrimination"
+        "discrimination",
+        "genetic mutation"
     ],
     "overview": "Two mutants, Rogue and Wolverine, come to a private academy for their kind whose resident superhero team, the X-Men, must oppose a terrorist organization with similar powers.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 748,
+        "name": "X-Men Collection",
+        "poster_path": "/31rqs6ZxFdi5nWZZaFPIr17q8jt.jpg",
+        "backdrop_path": "/ykVHlrE3aSvHYeIXOrWDsYZ18vv.jpg"
+    },
     "production_countries": [
         "United States"
     ]

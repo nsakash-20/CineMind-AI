@@ -34,6 +34,12 @@
     ],
     "overview": "Professor Charles Xavier and his team of genetically gifted superheroes face a rising tide of anti-mutant sentiment led by Col. William Stryker. Storm, Wolverine and Jean Grey must join Magneto and Mystique to unhinge Stryker's scheme to exterminate all mutants.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 748,
+        "name": "X-Men Collection",
+        "poster_path": "/31rqs6ZxFdi5nWZZaFPIr17q8jt.jpg",
+        "backdrop_path": "/ykVHlrE3aSvHYeIXOrWDsYZ18vv.jpg"
+    },
     "production_countries": [
         "United States"
     ]

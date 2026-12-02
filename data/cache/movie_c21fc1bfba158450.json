@@ -47,6 +47,12 @@
     ],
     "overview": "Timid bank clerk Stanley Ipkiss discovers a magical mask infused with the spirit of the Norse god Loki. Donning it transforms him into an unrestrained, green-faced, cartoon-like wild man. While the mask grants him the confidence to woo a local singer, it also makes him the target of a ruthless mobster.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 43072,
+        "name": "The Mask Collection",
+        "poster_path": "/h0qeHjvUBb1J9J7fvRtVdfsy0qL.jpg",
+        "backdrop_path": "/ucDNm5TJW1ji7kIjnX2SZYm7ATM.jpg"
+    },
     "production_countries": [
         "United States"
     ]

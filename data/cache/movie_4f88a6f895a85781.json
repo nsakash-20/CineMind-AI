@@ -36,6 +36,12 @@
     ],
     "overview": "Wisecracking mercenary Deadpool battles the evil and powerful Cable and other bad guys to save a boy's life.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 448150,
+        "name": "Deadpool Collection",
+        "poster_path": "/30c5jO7YEXuF8KiWXLg9m28GWDA.jpg",
+        "backdrop_path": "/dTq7mGyAR5eAydR532feWfjJjzm.jpg"
+    },
     "production_countries": [
         "United States"
     ]

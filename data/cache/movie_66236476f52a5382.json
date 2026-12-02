@@ -40,6 +40,12 @@
     ],
     "overview": "Following the events of Captain America: Civil War, Peter Parker, with the help of his mentor Tony Stark, tries to balance his life as an ordinary high school student in Queens, New York City, with fighting crime as his superhero alter ego Spider-Man as a new threat, the Vulture, emerges.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 531241,
+        "name": "Spider-Man (MCU) Collection",
+        "poster_path": "/nogV4th2P5QWYvQIMiWHj4CFLU9.jpg",
+        "backdrop_path": "/kPzNNNvdcXfQHqa8wf2pHT5rYs5.jpg"
+    },
     "production_countries": [
         "United States"
     ]

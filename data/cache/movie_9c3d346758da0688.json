@@ -55,6 +55,12 @@
     ],
     "overview": "A highly intelligent chimpanzee named Caesar has been living a peaceful suburban life ever since he was born. But when he gets taken to a cruel primate facility, Caesar decides to revolt against those who have harmed him.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 173710,
+        "name": "Planet of the Apes (Reboot) Collection",
+        "poster_path": "/afGkMC4HF0YtXYNkyfCgTDLFe6m.jpg",
+        "backdrop_path": "/iMhm0g555HgQNIXAMvnlgOiW5Rz.jpg"
+    },
     "production_countries": [
         "United Kingdom",
         "United States"

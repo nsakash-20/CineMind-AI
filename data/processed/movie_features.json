@@ -1029,8 +1029,8 @@
             "Action"
         ],
         "directors": [
-            "Joe Russo",
-            "Anthony Russo"
+            "Anthony Russo",
+            "Joe Russo"
         ],
         "cast": [
             "Robert Downey Jr.",
@@ -3309,75 +3309,6 @@
         ]
     },
     {
-        "title": "A Quiet Place Part II",
-        "year": 2020,
-        "tmdb_id": 520763,
-        "rating": 3.5,
-        "liked": false,
-        "has_review": false,
-        "watched": true,
-        "feedback_type": "rating",
-        "preference_signal": 0.3333,
-        "genres": [
-            "Science Fiction",
-            "Thriller",
-            "Horror"
-        ],
-        "directors": [
-            "John Krasinski"
-        ],
-        "cast": [
-            "Emily Blunt",
-            "John Krasinski",
-            "Millicent Simmonds",
-            "Noah Jupe",
-            "Cillian Murphy",
-            "Djimon Hounsou",
-            "Okieriete Onaodowan",
-            "Scoot McNairy",
-            "Zachary Golinger",
-            "Blake DeLong"
-        ],
-        "keywords": [
-            "new york city",
-            "island",
-            "post-apocalyptic future",
-            "radio transmission",
-            "alien life-form",
-            "death of father",
-            "child in peril",
-            "sequel",
-            "alien",
-            "flashback",
-            "psychological thriller",
-            "creature",
-            "alien invasion",
-            "parenting",
-            "family",
-            "survival horror",
-            "alien monster",
-            "human vs alien",
-            "sign languages",
-            "alien attack",
-            "hostile",
-            "hearing impaired",
-            "newborn baby",
-            "anxious",
-            "dreary",
-            "quiet",
-            "psychological horror",
-            "suspenseful",
-            "tense",
-            "sci-fi horror",
-            "frightened"
-        ],
-        "overview": "Following the events at home, the Abbott family now face the terrors of the outside world. Forced to venture into the unknown, they realize that the creatures that hunt by sound are not the only threats that lurk beyond the sand path.",
-        "original_language": "en",
-        "production_countries": [
-            "United States"
-        ]
-    },
-    {
         "title": "Chup",
         "year": 2022,
         "tmdb_id": 883125,
@@ -3458,51 +3389,6 @@
             "complex relationship"
         ],
         "overview": "The hardened son of a powerful industrialist returns home after years abroad and vows to take bloody revenge on those threatening his father's life.",
-        "original_language": "hi",
-        "production_countries": [
-            "India"
-        ]
-    },
-    {
-        "title": "Kill",
-        "year": 2023,
-        "tmdb_id": 1160018,
-        "rating": 4.0,
-        "liked": true,
-        "has_review": false,
-        "watched": true,
-        "feedback_type": "rating_and_like",
-        "preference_signal": 0.5556,
-        "genres": [
-            "Action",
-            "Crime",
-            "Thriller"
-        ],
-        "directors": [
-            "Nikhil Nagesh Bhat"
-        ],
-        "cast": [
-            "Lakshya",
-            "Raghav Juyal",
-            "Tanya Maniktala",
-            "Ashish Vidhyarthi",
-            "Abhishek Chauhan",
-            "Harsh Chhaya",
-            "Adrija Sinha",
-            "Meenal Kapoor",
-            "Madhu Raja",
-            "Arun Thakur"
-        ],
-        "keywords": [
-            "train",
-            "one man army",
-            "relationship",
-            "train robbery",
-            "aggressive",
-            "action hero",
-            "high octane"
-        ],
-        "overview": "When an army commando finds out his true love is engaged against her will, he boards a New Dehli-bound train in a daring quest to derail the arranged marriage. But when a gang of knife-wielding thieves begin to terrorize innocent passengers on his train, the commando takes them on, one by one.",
         "original_language": "hi",
         "production_countries": [
             "India"
@@ -9235,7 +9121,8 @@
             "superhuman",
             "school",
             "super power",
-            "discrimination"
+            "discrimination",
+            "genetic mutation"
         ],
         "overview": "Two mutants, Rogue and Wolverine, come to a private academy for their kind whose resident superhero team, the X-Men, must oppose a terrorist organization with similar powers.",
         "original_language": "en",
@@ -10844,55 +10731,6 @@
         ]
     },
     {
-        "title": "Godzilla × Kong: The New Empire",
-        "year": 2024,
-        "tmdb_id": 823464,
-        "rating": 3.0,
-        "liked": false,
-        "has_review": false,
-        "watched": true,
-        "feedback_type": "rating",
-        "preference_signal": 0.1111,
-        "genres": [
-            "Action",
-            "Adventure",
-            "Science Fiction"
-        ],
-        "directors": [
-            "Adam Wingard"
-        ],
-        "cast": [
-            "Rebecca Hall",
-            "Brian Tyree Henry",
-            "Dan Stevens",
-            "Kaylee Hottle",
-            "Alex Ferns",
-            "Fala Chen",
-            "Rachel House",
-            "Ron Smyck",
-            "Chantelle Jamieson",
-            "Greg Hatton"
-        ],
-        "keywords": [
-            "giant monster",
-            "sequel",
-            "dinosaur",
-            "monkey",
-            "kaiju",
-            "fantasy world",
-            "giant ape",
-            "godzilla",
-            "king kong",
-            "amused",
-            "monsterverse"
-        ],
-        "overview": "Following their explosive showdown, Godzilla and Kong must reunite against a colossal undiscovered threat hidden within our world, challenging their very existence – and our own.",
-        "original_language": "en",
-        "production_countries": [
-            "United States"
-        ]
-    },
-    {
         "title": "Dorothy",
         "year": 2026,
         "tmdb_id": 1578079,
@@ -11075,6 +10913,7 @@
             "courier service",
             "virus",
             "body horror",
+            "casual",
             "zombie horror",
             "medical courier"
         ],
@@ -11297,9 +11136,9 @@
         "feedback_type": "rating_and_like",
         "preference_signal": 0.7778,
         "genres": [
-            "Fantasy",
             "Action",
-            "Adventure"
+            "Adventure",
+            "Drama"
         ],
         "directors": [
             "Nitesh Tiwari"
@@ -11668,7 +11507,7 @@
             "personification",
             "3d animation",
             "rivals",
-            "rivals to friends"
+            "enemies to friends"
         ],
         "overview": "A look at the relationship between Mike and Sulley during their days at Monsters University — when they weren't necessarily the best of friends.",
         "original_language": "en",
@@ -11862,8 +11701,8 @@
             "Mikey Madison",
             "Jeremy Allen White",
             "Jeremy Strong",
-            "Wunmi Mosaku",
             "Betty Gilpin",
+            "Wunmi Mosaku",
             "Billy Magnussen",
             "Bill Burr",
             "Gbenga Akinnagbe",

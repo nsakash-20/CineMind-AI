@@ -48,6 +48,12 @@
     ],
     "overview": "When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 1531466,
+        "name": "Weapons Collection",
+        "poster_path": "/xoeSn325CFQLt1WC9jSBBTsvPWR.jpg",
+        "backdrop_path": "/xt2V8A0NVw4lUIUU8gRLnrCBrIR.jpg"
+    },
     "production_countries": [
         "United States"
     ]

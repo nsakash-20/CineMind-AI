@@ -41,6 +41,12 @@
     ],
     "overview": "The ultimate X-Men ensemble fights a war for the survival of the species across two time periods as they join forces with their younger selves in an epic battle that must change the past – to save our future.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 748,
+        "name": "X-Men Collection",
+        "poster_path": "/31rqs6ZxFdi5nWZZaFPIr17q8jt.jpg",
+        "backdrop_path": "/ykVHlrE3aSvHYeIXOrWDsYZ18vv.jpg"
+    },
     "production_countries": [
         "United States"
     ]

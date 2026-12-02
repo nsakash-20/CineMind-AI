@@ -42,6 +42,12 @@
     ],
     "overview": "A family is forced to live in silence while hiding from creatures that hunt by sound.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 521226,
+        "name": "A Quiet Place Collection",
+        "poster_path": "/7WkFgOFJ6kKpqfEUo78zS3gjDlm.jpg",
+        "backdrop_path": "/aYIWZ8SmnZt6rDCuIvXzzcnxjWC.jpg"
+    },
     "production_countries": [
         "United States"
     ]

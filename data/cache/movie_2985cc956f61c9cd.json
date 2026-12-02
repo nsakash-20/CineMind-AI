@@ -41,6 +41,12 @@
     ],
     "overview": "The quiet life of a terrier named Max is upended when his owner takes in Duke, a stray whom Max instantly dislikes.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 427084,
+        "name": "The Secret Life of Pets Collection",
+        "poster_path": "/d83LVydlQonKdshwQyLYx48D3LH.jpg",
+        "backdrop_path": "/fAibj0DIT8gk5jQtsEor66QKCsR.jpg"
+    },
     "production_countries": [
         "United States"
     ]

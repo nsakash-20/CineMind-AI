@@ -47,6 +47,12 @@
     ],
     "overview": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 544669,
+        "name": "Minions Collection",
+        "poster_path": "/lqU48HkuPDpbumwHk9syT7FbxpC.jpg",
+        "backdrop_path": "/62Qe28oi9PaK3P2ljDYUDTGAyST.jpg"
+    },
     "production_countries": [
         "United States"
     ]

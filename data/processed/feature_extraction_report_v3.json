@@ -1,0 +1,15 @@
+{
+    "original_csv_records": 369,
+    "unique_title_year_records": 238,
+    "verified_tmdb_matches": 224,
+    "features_extracted": 224,
+    "franchise_movies": 121,
+    "standalone_movies": 103,
+    "unique_collections": 68,
+    "unmatched_feedback": 0,
+    "rating_conflicts": 0,
+    "rating_and_like": 33,
+    "rating_only": 190,
+    "like_only": 0,
+    "watched_unrated": 1
+}

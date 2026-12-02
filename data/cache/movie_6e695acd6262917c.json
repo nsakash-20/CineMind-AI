@@ -28,6 +28,12 @@
     ],
     "overview": "Following the events of 'Stree', the town of Chanderi is being haunted again. This time, women are mysteriously abducted by a terrifying headless entity. Once again, it's up to Vicky and friends to save their town and loved ones.",
     "original_language": "hi",
+    "belongs_to_collection": {
+        "id": 1639816,
+        "name": "Stree Collection",
+        "poster_path": "/tmadiOX8ouEpT7JxYLwzUzX6IS3.jpg",
+        "backdrop_path": null
+    },
     "production_countries": [
         "India"
     ]

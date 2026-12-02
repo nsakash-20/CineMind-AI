@@ -50,6 +50,12 @@
     ],
     "overview": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 178106,
+        "name": "Darko Collection",
+        "poster_path": "/imxo9Rl7as7P8EA9c4DFYWmFfy8.jpg",
+        "backdrop_path": "/hja7IzXp6how8eD1WHriI386TGY.jpg"
+    },
     "production_countries": [
         "United States"
     ]

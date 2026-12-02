@@ -40,6 +40,12 @@
     ],
     "overview": "After the re-emergence of the world's first mutant, world-destroyer Apocalypse, the X-Men must unite to defeat his extinction level plan.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 748,
+        "name": "X-Men Collection",
+        "poster_path": "/31rqs6ZxFdi5nWZZaFPIr17q8jt.jpg",
+        "backdrop_path": "/ykVHlrE3aSvHYeIXOrWDsYZ18vv.jpg"
+    },
     "production_countries": [
         "United States"
     ]

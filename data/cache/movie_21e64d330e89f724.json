@@ -41,6 +41,12 @@
     ],
     "overview": "On one last grueling mission during Army Ranger training, a combat engineer must lead his unit in a fight against a giant otherworldly killing machine.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 1707178,
+        "name": "War Machine Collection",
+        "poster_path": "/jsahBwgfKOQaKXHDmKOb0zP54Aa.jpg",
+        "backdrop_path": null
+    },
     "production_countries": [
         "Australia",
         "United States"

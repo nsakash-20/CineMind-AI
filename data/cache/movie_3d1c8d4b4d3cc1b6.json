@@ -41,6 +41,12 @@
     ],
     "overview": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 131296,
+        "name": "Thor Collection",
+        "poster_path": "/1fGblAmaE2wU6ts2A83eWBgkmHs.jpg",
+        "backdrop_path": "/3KL8UNKFWgIKXzLHjwY0uwgjzYl.jpg"
+    },
     "production_countries": [
         "United States"
     ]

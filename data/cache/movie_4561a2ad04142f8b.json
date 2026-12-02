@@ -49,6 +49,12 @@
     ],
     "overview": "Ethan and team take on their most impossible mission yet—eradicating 'The Syndicate', an International and highly-skilled rogue organization committed to destroying the IMF.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 87359,
+        "name": "Mission: Impossible Collection",
+        "poster_path": "/geEjCGfdmRAA1skBPwojcdvnZ8A.jpg",
+        "backdrop_path": "/mroWh717g0Ah2c0rrPGW6f3EWMM.jpg"
+    },
     "production_countries": [
         "United States",
         "China"

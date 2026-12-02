@@ -42,6 +42,12 @@
     ],
     "overview": "During World War II, Steve Rogers is a sickly man from Brooklyn who's transformed into super-soldier Captain America to aid in the war effort. Rogers must stop the Red Skull – Adolf Hitler's ruthless head of weaponry, and the leader of an organization that intends to use a mysterious device of untold powers for world domination.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 131295,
+        "name": "Captain America Collection",
+        "poster_path": "/2tOgiY533JSFp7OrVlkeRJvsZpI.jpg",
+        "backdrop_path": "/7kVucUYqz8fZkOmFtA8opDwJFXM.jpg"
+    },
     "production_countries": [
         "United States"
     ]

@@ -50,6 +50,12 @@
     ],
     "overview": "27 years after overcoming the malevolent supernatural entity Pennywise, the former members of the Losers' Club, who have grown up and moved away from Derry, are brought back together by a devastating phone call.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 477962,
+        "name": "It Collection",
+        "poster_path": "/tZ55C7gPExwzvBLCsZMqFZMbB2I.jpg",
+        "backdrop_path": "/zTlvziOLzdUqUqQ3KZ4W9ex4sBD.jpg"
+    },
     "production_countries": [
         "United States"
     ]

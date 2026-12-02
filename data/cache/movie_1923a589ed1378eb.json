@@ -37,6 +37,12 @@
     ],
     "overview": "When siblings Judy and Peter discover an enchanted board game that opens the door to a magical world, they unwittingly invite Alan -- an adult who's been trapped inside the game for 26 years -- into their living room. Alan's only hope for freedom is to finish the game, which proves risky as all three find themselves running from giant rhinoceroses, evil monkeys and other terrifying creatures.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 495527,
+        "name": "Jumanji Collection",
+        "poster_path": "/AetcZzB9dcbzEWmnvvTF74HjCOU.jpg",
+        "backdrop_path": "/lk1rUYIZZ8yBIfkPhr0Llwdda28.jpg"
+    },
     "production_countries": [
         "United States"
     ]

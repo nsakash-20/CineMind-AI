@@ -39,6 +39,12 @@
     ],
     "overview": "Woody, Buzz, and the rest of Andy's toys haven't been played with in years. With Andy about to go to college, the gang find themselves accidentally left at a nefarious day care center. The toys must band together to escape and return home to Andy.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 10194,
+        "name": "Toy Story Collection",
+        "poster_path": "/rki5qLuwb0xnnE9seehxO9TlLhW.jpg",
+        "backdrop_path": "/hApclyB9NEZEQujAVajzi5iWE4a.jpg"
+    },
     "production_countries": [
         "United States"
     ]

@@ -36,6 +36,12 @@
     ],
     "overview": "Billy Batson and his foster siblings, who transform into superheroes by saying \"Shazam!\", are forced to get back into action and fight the Daughters of Atlas, who they must stop from using a weapon that could destroy the world.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 724848,
+        "name": "Shazam! Collection",
+        "poster_path": "/qZ5EoG97hmlqCfNI2VWeMGIXJPJ.jpg",
+        "backdrop_path": "/8yak06wMUWUip8TdDMYc7NpntgR.jpg"
+    },
     "production_countries": [
         "United States"
     ]

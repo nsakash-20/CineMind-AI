@@ -37,6 +37,12 @@
     ],
     "overview": "In a time when monsters walk the Earth, humanity’s fight for its future sets Godzilla and Kong on a collision course that will see the two most powerful forces of nature on the planet collide in a spectacular battle for the ages.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 535313,
+        "name": "Godzilla Collection",
+        "poster_path": "/inNN466SKHNjbGmpfhfsaPQNleS.jpg",
+        "backdrop_path": "/psZ5CETZoaq2VRnxk95HuxOnI5D.jpg"
+    },
     "production_countries": [
         "United States"
     ]

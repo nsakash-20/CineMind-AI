@@ -36,6 +36,12 @@
     ],
     "overview": "A boy is given the ability to become an adult superhero in times of need with a single magic word.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 724848,
+        "name": "Shazam! Collection",
+        "poster_path": "/qZ5EoG97hmlqCfNI2VWeMGIXJPJ.jpg",
+        "backdrop_path": "/8yak06wMUWUip8TdDMYc7NpntgR.jpg"
+    },
     "production_countries": [
         "United States"
     ]

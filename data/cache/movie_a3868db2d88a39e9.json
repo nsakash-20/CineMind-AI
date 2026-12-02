@@ -40,6 +40,12 @@
     ],
     "overview": "A fanboy of a supervillain supergroup known as the Vicious 6, Gru hatches a plan to become evil enough to join them, with the backup of his followers, the Minions.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 544669,
+        "name": "Minions Collection",
+        "poster_path": "/lqU48HkuPDpbumwHk9syT7FbxpC.jpg",
+        "backdrop_path": "/62Qe28oi9PaK3P2ljDYUDTGAyST.jpg"
+    },
     "production_countries": [
         "United States"
     ]

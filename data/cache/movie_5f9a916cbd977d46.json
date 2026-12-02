@@ -36,6 +36,12 @@
     ],
     "overview": "The Guardians must fight to keep their newfound family together as they unravel the mysteries of Peter Quill's true parentage.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 284433,
+        "name": "Guardians of the Galaxy Collection",
+        "poster_path": "/kFWLxUwcSpiLzszZbxUIZT9g6WR.jpg",
+        "backdrop_path": "/sxyF4lVkEvOLVzr8jOF5K5nrMh3.jpg"
+    },
     "production_countries": [
         "United States"
     ]

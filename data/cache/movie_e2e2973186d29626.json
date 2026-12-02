@@ -42,6 +42,12 @@
     ],
     "overview": "Before Charles Xavier and Erik Lensherr took the names Professor X and Magneto, they were two young men discovering their powers for the first time. Before they were arch-enemies, they were closest of friends, working together with other mutants (some familiar, some new), to stop the greatest threat the world has ever known.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 748,
+        "name": "X-Men Collection",
+        "poster_path": "/31rqs6ZxFdi5nWZZaFPIr17q8jt.jpg",
+        "backdrop_path": "/ykVHlrE3aSvHYeIXOrWDsYZ18vv.jpg"
+    },
     "production_countries": [
         "United States"
     ]

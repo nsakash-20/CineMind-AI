@@ -41,6 +41,12 @@
     ],
     "overview": "Peter Parker and his friends go on a summer trip to Europe. However, they will hardly be able to rest - Peter will have to agree to help Nick Fury uncover the mystery of creatures that cause natural disasters and destruction throughout the continent.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 531241,
+        "name": "Spider-Man (MCU) Collection",
+        "poster_path": "/nogV4th2P5QWYvQIMiWHj4CFLU9.jpg",
+        "backdrop_path": "/kPzNNNvdcXfQHqa8wf2pHT5rYs5.jpg"
+    },
     "production_countries": [
         "United States"
     ]

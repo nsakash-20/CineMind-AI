@@ -33,6 +33,12 @@
     ],
     "overview": "When a zombie virus pushes Korea into a state of emergency, those trapped on an express train to Busan must fight for their own survival.",
     "original_language": "ko",
+    "belongs_to_collection": {
+        "id": 619537,
+        "name": "Train to Busan Collection",
+        "poster_path": "/zzINsKDOWa8XXL7cPvSBID9FUL7.jpg",
+        "backdrop_path": "/qFKb25O9ROiGYt3GwtuXG5Lb2J.jpg"
+    },
     "production_countries": [
         "South Korea"
     ]

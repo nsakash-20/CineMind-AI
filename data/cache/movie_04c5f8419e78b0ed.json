@@ -39,6 +39,12 @@
     ],
     "overview": "When three friends finally come to after a raucous night of bachelor-party revelry, they find a baby in the closet and a tiger in the bathroom. But they can't seem to locate their best friend, Doug – who's supposed to be tying the knot. Launching a frantic search for Doug, the trio perseveres through a nasty hangover to try to make it to the church on time.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 86119,
+        "name": "The Hangover Collection",
+        "poster_path": "/x8D6HXhmvdtPhM219J5Rc6ESagr.jpg",
+        "backdrop_path": "/9tpB49XNPEvxEkdsIkJWP0sZWtf.jpg"
+    },
     "production_countries": [
         "United States"
     ]

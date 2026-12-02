@@ -41,6 +41,12 @@
     ],
     "overview": "It's the battle of wills, as Andie needs to prove she can dump a guy in 10 days, whereas Ben needs to prove he can win a girl in 10 days. Now, the clock is ticking—and the wildly entertaining comedy smash is off and running in this irresistible tale of sex, lies and outrageous romantic fireworks!",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 1755842,
+        "name": "How to Lose a Guy Collection",
+        "poster_path": null,
+        "backdrop_path": null
+    },
     "production_countries": [
         "United States"
     ]

@@ -46,6 +46,12 @@
     ],
     "overview": "When Bella Swan moves to a small town in the Pacific Northwest, she falls in love with Edward Cullen, a mysterious classmate who reveals himself to be a 108-year-old vampire. Despite Edward's repeated cautions, Bella can't stay away from him, a fatal move that endangers her own life.",
     "original_language": "en",
+    "belongs_to_collection": {
+        "id": 33514,
+        "name": "Twilight Collection",
+        "poster_path": "/3PlBwwizkPDZITeIPUlXQCejeQD.jpg",
+        "backdrop_path": "/3be0BffeZTyMbj4Ndzo6Y877SBQ.jpg"
+    },
     "production_countries": [
         "United Kingdom",
         "United States"
