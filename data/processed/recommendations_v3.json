@@ -1,0 +1,1501 @@
+[
+    {
+        "tmdb_id": 872585,
+        "title": "Oppenheimer",
+        "release_date": "2023-07-19",
+        "overview": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
+        "genre_ids": [
+            18,
+            36,
+            10752
+        ],
+        "vote_average": 8.0,
+        "vote_count": 13015,
+        "popularity": 39.3861,
+        "original_language": "en",
+        "poster_path": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+        "genres": [
+            "Drama",
+            "History",
+            "War"
+        ],
+        "directors": [
+            "Christopher Nolan"
+        ],
+        "cast": [
+            "Cillian Murphy",
+            "Emily Blunt",
+            "Matt Damon",
+            "Robert Downey Jr.",
+            "Florence Pugh",
+            "Josh Hartnett",
+            "Casey Affleck",
+            "Rami Malek",
+            "Kenneth Branagh",
+            "Benny Safdie"
+        ],
+        "keywords": [
+            "husband wife relationship",
+            "based on novel or book",
+            "atomic bomb",
+            "patriotism",
+            "new mexico",
+            "world war ii",
+            "atomic bomb test",
+            "physics",
+            "biography",
+            "based on true story",
+            "antisemitism",
+            "interrogation",
+            "guilt",
+            "historical event",
+            "nuclear weapons",
+            "communism",
+            "red scare",
+            "mccarthyism",
+            "top secret project",
+            "moral dilemma",
+            "usa politics",
+            "1940s",
+            "20th century",
+            "manhattan project",
+            "los alamos"
+        ],
+        "belongs_to_collection": null,
+        "metadata_status": "enriched",
+        "score": 0.64,
+        "relevance": 0.6252,
+        "raw_relevance": 0.6669,
+        "evidence_coverage": 0.75,
+        "novelty": 0.8333,
+        "popularity_score": 0.6696,
+        "score_breakdown": {
+            "genres": 0.6455,
+            "directors": 0.911,
+            "cast": 0.5883,
+            "keywords": 0.5
+        },
+        "matched_features": {
+            "genres": [
+                {
+                    "name": "drama",
+                    "score": 0.519,
+                    "confidence": 1.0,
+                    "evidence_count": 64,
+                    "affinity": 0.519
+                },
+                {
+                    "name": "war",
+                    "score": 0.926,
+                    "confidence": 0.451,
+                    "evidence_count": 3,
+                    "affinity": 0.926
+                }
+            ],
+            "directors": [
+                {
+                    "name": "christopher nolan",
+                    "score": 0.911,
+                    "confidence": 0.632,
+                    "evidence_count": 5,
+                    "affinity": 0.911
+                }
+            ],
+            "cast": [
+                {
+                    "name": "florence pugh",
+                    "score": 0.556,
+                    "confidence": 0.451,
+                    "evidence_count": 3,
+                    "affinity": 0.556
+                },
+                {
+                    "name": "cillian murphy",
+                    "score": 0.593,
+                    "confidence": 0.451,
+                    "evidence_count": 3,
+                    "affinity": 0.593
+                },
+                {
+                    "name": "robert downey jr.",
+                    "score": 0.611,
+                    "confidence": 0.551,
+                    "evidence_count": 4,
+                    "affinity": 0.611
+                }
+            ],
+            "keywords": []
+        },
+        "positive_matches": {
+            "genres": [
+                "war"
+            ],
+            "directors": [
+                "christopher nolan"
+            ],
+            "cast": [],
+            "keywords": []
+        },
+        "negative_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [],
+            "keywords": []
+        },
+        "positive_match_count": 2,
+        "negative_match_count": 0,
+        "recommendation_type": "personalized",
+        "diversity_penalty": 0.0,
+        "ranking_score": 0.64
+    },
+    {
+        "tmdb_id": 77,
+        "title": "Memento",
+        "release_date": "2000-10-11",
+        "overview": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why.",
+        "genre_ids": [
+            9648,
+            53
+        ],
+        "vote_average": 8.175,
+        "vote_count": 17126,
+        "popularity": 27.9385,
+        "original_language": "en",
+        "poster_path": "/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
+        "genres": [
+            "Mystery",
+            "Thriller"
+        ],
+        "directors": [
+            "Christopher Nolan"
+        ],
+        "cast": [
+            "Guy Pearce",
+            "Carrie-Anne Moss",
+            "Joe Pantoliano",
+            "Mark Boone Junior",
+            "Russ Fega",
+            "Jorja Fox",
+            "Stephen Tobolowsky",
+            "Harriet Sansom Harris",
+            "Thomas Lennon",
+            "Callum Keith Rennie"
+        ],
+        "keywords": [
+            "drug dealer",
+            "amnesia",
+            "insulin",
+            "tattoo",
+            "waitress",
+            "motel",
+            "manipulation",
+            "flashback",
+            "confusion",
+            "revenge",
+            "murder",
+            "memory loss",
+            "memory",
+            "psychological thriller",
+            "whodunit",
+            "los angeles, california",
+            "polaroid",
+            "insurance investigator",
+            "based on short story",
+            "nonlinear timeline",
+            "mourning",
+            "phone call",
+            "paranoid",
+            "neo-noir",
+            "somber",
+            "reverse chronology",
+            "awestruck",
+            "bewildered",
+            "bold",
+            "anterograde amnesia"
+        ],
+        "belongs_to_collection": null,
+        "metadata_status": "enriched",
+        "score": 0.5888,
+        "relevance": 0.5784,
+        "raw_relevance": 0.5922,
+        "evidence_coverage": 0.85,
+        "novelty": 0.725,
+        "popularity_score": 0.6093,
+        "score_breakdown": {
+            "genres": 0.4862,
+            "directors": 0.911,
+            "cast": 0.5,
+            "keywords": 0.4773
+        },
+        "matched_features": {
+            "genres": [
+                {
+                    "name": "thriller",
+                    "score": 0.467,
+                    "confidence": 0.999,
+                    "evidence_count": 35,
+                    "affinity": 0.467
+                },
+                {
+                    "name": "mystery",
+                    "score": 0.506,
+                    "confidence": 0.973,
+                    "evidence_count": 18,
+                    "affinity": 0.506
+                }
+            ],
+            "directors": [
+                {
+                    "name": "christopher nolan",
+                    "score": 0.911,
+                    "confidence": 0.632,
+                    "evidence_count": 5,
+                    "affinity": 0.911
+                }
+            ],
+            "cast": [],
+            "keywords": [
+                {
+                    "name": "psychological thriller",
+                    "score": 0.467,
+                    "confidence": 0.865,
+                    "evidence_count": 10,
+                    "affinity": 0.467
+                },
+                {
+                    "name": "murder",
+                    "score": 0.511,
+                    "confidence": 0.632,
+                    "evidence_count": 5,
+                    "affinity": 0.511
+                },
+                {
+                    "name": "nonlinear timeline",
+                    "score": 0.556,
+                    "confidence": 0.551,
+                    "evidence_count": 4,
+                    "affinity": 0.556
+                },
+                {
+                    "name": "amnesia",
+                    "score": 0.5,
+                    "confidence": 0.551,
+                    "evidence_count": 4,
+                    "affinity": 0.5
+                },
+                {
+                    "name": "neo-noir",
+                    "score": 0.704,
+                    "confidence": 0.699,
+                    "evidence_count": 6,
+                    "affinity": 0.704
+                },
+                {
+                    "name": "bewildered",
+                    "score": 0.111,
+                    "confidence": 0.632,
+                    "evidence_count": 5,
+                    "affinity": 0.111
+                },
+                {
+                    "name": "revenge",
+                    "score": 0.381,
+                    "confidence": 0.753,
+                    "evidence_count": 7,
+                    "affinity": 0.381
+                },
+                {
+                    "name": "flashback",
+                    "score": 0.6,
+                    "confidence": 0.632,
+                    "evidence_count": 5,
+                    "affinity": 0.6
+                }
+            ]
+        },
+        "positive_matches": {
+            "genres": [],
+            "directors": [
+                "christopher nolan"
+            ],
+            "cast": [],
+            "keywords": [
+                "neo-noir"
+            ]
+        },
+        "negative_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [],
+            "keywords": [
+                "bewildered"
+            ]
+        },
+        "positive_match_count": 2,
+        "negative_match_count": 1,
+        "recommendation_type": "personalized",
+        "diversity_penalty": 0.0,
+        "ranking_score": 0.5888
+    },
+    {
+        "tmdb_id": 466272,
+        "title": "Once Upon a Time in... Hollywood",
+        "release_date": "2019-07-24",
+        "overview": "Los Angeles, 1969. TV star Rick Dalton, a struggling actor specializing in westerns, and stuntman Cliff Booth, his best friend, try to survive in a constantly changing movie industry. Dalton is the neighbor of the young and promising actress and model Sharon Tate, who has just married the prestigious Polish director Roman Polanski…",
+        "genre_ids": [
+            35,
+            18,
+            53
+        ],
+        "vote_average": 7.4,
+        "vote_count": 15642,
+        "popularity": 24.0675,
+        "original_language": "en",
+        "poster_path": "/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg",
+        "genres": [
+            "Comedy",
+            "Drama",
+            "Thriller"
+        ],
+        "directors": [
+            "Quentin Tarantino"
+        ],
+        "cast": [
+            "Leonardo DiCaprio",
+            "Brad Pitt",
+            "Margot Robbie",
+            "Emile Hirsch",
+            "Margaret Qualley",
+            "Timothy Olyphant",
+            "Julia Butters",
+            "Austin Butler",
+            "Dakota Fanning",
+            "Bruce Dern"
+        ],
+        "keywords": [
+            "movie business",
+            "male friendship",
+            "cult",
+            "based on true story",
+            "celebrity",
+            "fame",
+            "hollywood",
+            "los angeles, california",
+            "historical fiction",
+            "period drama",
+            "buddy",
+            "filmmaking",
+            "struggling actor",
+            "satanic cult",
+            "revisionist history",
+            "duringcreditsstinger",
+            "western filmmaking",
+            "manson family murders",
+            "1960s",
+            "stunt double",
+            "old hollywood",
+            "absurd"
+        ],
+        "belongs_to_collection": {
+            "id": 1458846,
+            "name": "Once Upon a Time... in Hollywood Collection",
+            "poster_path": "/zSFTSrkFR3LXaendVM76fzfGtTE.jpg",
+            "backdrop_path": "/sc8y1hXYMiOf0qtc7LnmYh54LBM.jpg"
+        },
+        "metadata_status": "enriched",
+        "score": 0.5796,
+        "relevance": 0.5696,
+        "raw_relevance": 0.5696,
+        "evidence_coverage": 1.0,
+        "novelty": 0.7419,
+        "popularity_score": 0.5833,
+        "score_breakdown": {
+            "genres": 0.4853,
+            "directors": 0.694,
+            "cast": 0.5817,
+            "keywords": 0.556
+        },
+        "matched_features": {
+            "genres": [
+                {
+                    "name": "drama",
+                    "score": 0.519,
+                    "confidence": 1.0,
+                    "evidence_count": 64,
+                    "affinity": 0.519
+                },
+                {
+                    "name": "thriller",
+                    "score": 0.467,
+                    "confidence": 0.999,
+                    "evidence_count": 35,
+                    "affinity": 0.467
+                },
+                {
+                    "name": "comedy",
+                    "score": 0.47,
+                    "confidence": 1.0,
+                    "evidence_count": 61,
+                    "affinity": 0.47
+                }
+            ],
+            "directors": [
+                {
+                    "name": "quentin tarantino",
+                    "score": 0.694,
+                    "confidence": 0.551,
+                    "evidence_count": 4,
+                    "affinity": 0.694
+                }
+            ],
+            "cast": [
+                {
+                    "name": "leonardo dicaprio",
+                    "score": 0.556,
+                    "confidence": 0.451,
+                    "evidence_count": 3,
+                    "affinity": 0.556
+                },
+                {
+                    "name": "brad pitt",
+                    "score": 0.6,
+                    "confidence": 0.632,
+                    "evidence_count": 5,
+                    "affinity": 0.6
+                }
+            ],
+            "keywords": [
+                {
+                    "name": "historical fiction",
+                    "score": 0.556,
+                    "confidence": 0.551,
+                    "evidence_count": 4,
+                    "affinity": 0.556
+                },
+                {
+                    "name": "period drama",
+                    "score": 0.556,
+                    "confidence": 0.632,
+                    "evidence_count": 5,
+                    "affinity": 0.556
+                }
+            ]
+        },
+        "positive_matches": {
+            "genres": [],
+            "directors": [
+                "quentin tarantino"
+            ],
+            "cast": [],
+            "keywords": []
+        },
+        "negative_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [],
+            "keywords": []
+        },
+        "positive_match_count": 1,
+        "negative_match_count": 0,
+        "recommendation_type": "personalized",
+        "diversity_penalty": 0.0195,
+        "ranking_score": 0.5601
+    },
+    {
+        "tmdb_id": 68718,
+        "title": "Django Unchained",
+        "release_date": "2012-12-25",
+        "overview": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+        "genre_ids": [
+            18,
+            37
+        ],
+        "vote_average": 8.194,
+        "vote_count": 29065,
+        "popularity": 32.5166,
+        "original_language": "en",
+        "poster_path": "/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg",
+        "genres": [
+            "Drama",
+            "Western"
+        ],
+        "directors": [
+            "Quentin Tarantino"
+        ],
+        "cast": [
+            "Jamie Foxx",
+            "Christoph Waltz",
+            "Leonardo DiCaprio",
+            "Kerry Washington",
+            "Samuel L. Jackson",
+            "Walton Goggins",
+            "Dennis Christopher",
+            "James Remar",
+            "David Steen",
+            "Dana Gourrier"
+        ],
+        "keywords": [
+            "rescue",
+            "friendship",
+            "bounty hunter",
+            "ku klux klan",
+            "texas",
+            "slavery",
+            "plantation",
+            "revenge",
+            "racism",
+            "slave trade",
+            "aftercreditsstinger",
+            "black slave",
+            "19th century",
+            "white supremacy",
+            "deep south",
+            "old west",
+            "mississippi",
+            "appreciative"
+        ],
+        "belongs_to_collection": null,
+        "metadata_status": "enriched",
+        "score": 0.5659,
+        "relevance": 0.5483,
+        "raw_relevance": 0.5483,
+        "evidence_coverage": 1.0,
+        "novelty": 0.7241,
+        "popularity_score": 0.6359,
+        "score_breakdown": {
+            "genres": 0.519,
+            "directors": 0.694,
+            "cast": 0.5399,
+            "keywords": 0.4488
+        },
+        "matched_features": {
+            "genres": [
+                {
+                    "name": "drama",
+                    "score": 0.519,
+                    "confidence": 1.0,
+                    "evidence_count": 64,
+                    "affinity": 0.519
+                }
+            ],
+            "directors": [
+                {
+                    "name": "quentin tarantino",
+                    "score": 0.694,
+                    "confidence": 0.551,
+                    "evidence_count": 4,
+                    "affinity": 0.694
+                }
+            ],
+            "cast": [
+                {
+                    "name": "leonardo dicaprio",
+                    "score": 0.556,
+                    "confidence": 0.451,
+                    "evidence_count": 3,
+                    "affinity": 0.556
+                },
+                {
+                    "name": "jamie foxx",
+                    "score": 0.611,
+                    "confidence": 0.551,
+                    "evidence_count": 4,
+                    "affinity": 0.611
+                },
+                {
+                    "name": "samuel l. jackson",
+                    "score": 0.463,
+                    "confidence": 0.699,
+                    "evidence_count": 6,
+                    "affinity": 0.463
+                },
+                {
+                    "name": "christoph waltz",
+                    "score": 0.556,
+                    "confidence": 0.451,
+                    "evidence_count": 3,
+                    "affinity": 0.556
+                }
+            ],
+            "keywords": [
+                {
+                    "name": "friendship",
+                    "score": 0.504,
+                    "confidence": 0.926,
+                    "evidence_count": 13,
+                    "affinity": 0.504
+                },
+                {
+                    "name": "revenge",
+                    "score": 0.381,
+                    "confidence": 0.753,
+                    "evidence_count": 7,
+                    "affinity": 0.381
+                }
+            ]
+        },
+        "positive_matches": {
+            "genres": [],
+            "directors": [
+                "quentin tarantino"
+            ],
+            "cast": [],
+            "keywords": []
+        },
+        "negative_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [],
+            "keywords": []
+        },
+        "positive_match_count": 1,
+        "negative_match_count": 0,
+        "recommendation_type": "personalized",
+        "diversity_penalty": 0.0195,
+        "ranking_score": 0.5464
+    },
+    {
+        "tmdb_id": 6977,
+        "title": "No Country for Old Men",
+        "release_date": "2007-11-09",
+        "overview": "Llewelyn Moss stumbles upon dead bodies, $2 million and a hoard of heroin in a Texas desert, but methodical killer Anton Chigurh comes looking for it, with local sheriff Ed Tom Bell hot on his trail. The roles of prey and predator blur as the violent pursuit of money and justice collide.",
+        "genre_ids": [
+            80,
+            53,
+            37
+        ],
+        "vote_average": 7.95,
+        "vote_count": 14145,
+        "popularity": 17.8714,
+        "original_language": "en",
+        "poster_path": "/6d5XOczc226jECq0LIX0siKtgHR.jpg",
+        "genres": [
+            "Crime",
+            "Thriller",
+            "Western"
+        ],
+        "directors": [
+            "Joel Coen",
+            "Ethan Coen"
+        ],
+        "cast": [
+            "Javier Bardem",
+            "Tommy Lee Jones",
+            "Josh Brolin",
+            "Woody Harrelson",
+            "Kelly Macdonald",
+            "Garret Dillahunt",
+            "Tess Harper",
+            "Barry Corbin",
+            "Stephen Root",
+            "Rodger Boyce"
+        ],
+        "keywords": [
+            "vietnam veteran",
+            "sheriff",
+            "trailer park",
+            "based on novel or book",
+            "hitman",
+            "psychopath",
+            "drug trafficking",
+            "texas",
+            "motel",
+            "usa–mexico border",
+            "drug cartel",
+            "fate",
+            "desert",
+            "modern-day western",
+            "neo-western",
+            "tracking device",
+            "cold blooded killer",
+            "motel room",
+            "cartel",
+            "neo-noir",
+            "1980s",
+            "mexican cartel",
+            "drug deal",
+            "coin toss",
+            "human nature",
+            "captive bolt gun",
+            "western noir",
+            "horror western",
+            "faithful adaptation"
+        ],
+        "belongs_to_collection": null,
+        "metadata_status": "enriched",
+        "score": 0.5477,
+        "relevance": 0.5285,
+        "raw_relevance": 0.5381,
+        "evidence_coverage": 0.75,
+        "novelty": 0.9048,
+        "popularity_score": 0.5319,
+        "score_breakdown": {
+            "genres": 0.463,
+            "directors": 0.5,
+            "cast": 0.5,
+            "keywords": 0.704
+        },
+        "matched_features": {
+            "genres": [
+                {
+                    "name": "thriller",
+                    "score": 0.467,
+                    "confidence": 0.999,
+                    "evidence_count": 35,
+                    "affinity": 0.467
+                },
+                {
+                    "name": "crime",
+                    "score": 0.459,
+                    "confidence": 0.99,
+                    "evidence_count": 23,
+                    "affinity": 0.459
+                }
+            ],
+            "directors": [],
+            "cast": [
+                {
+                    "name": "josh brolin",
+                    "score": 0.5,
+                    "confidence": 0.551,
+                    "evidence_count": 4,
+                    "affinity": 0.5
+                }
+            ],
+            "keywords": [
+                {
+                    "name": "neo-noir",
+                    "score": 0.704,
+                    "confidence": 0.699,
+                    "evidence_count": 6,
+                    "affinity": 0.704
+                }
+            ]
+        },
+        "positive_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [],
+            "keywords": [
+                "neo-noir"
+            ]
+        },
+        "negative_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [],
+            "keywords": []
+        },
+        "positive_match_count": 1,
+        "negative_match_count": 0,
+        "recommendation_type": "personalized",
+        "diversity_penalty": 0.0211,
+        "ranking_score": 0.5266
+    },
+    {
+        "tmdb_id": 1084244,
+        "title": "Toy Story 5",
+        "release_date": "2026-06-17",
+        "overview": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
+        "genre_ids": [
+            16,
+            10751,
+            35,
+            12
+        ],
+        "vote_average": 8.2,
+        "vote_count": 2940,
+        "popularity": 51.4437,
+        "original_language": "en",
+        "poster_path": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+        "genres": [
+            "Animation",
+            "Family",
+            "Comedy",
+            "Adventure"
+        ],
+        "directors": [
+            "Andrew Stanton"
+        ],
+        "cast": [
+            "Joan Cusack",
+            "Tom Hanks",
+            "Tim Allen",
+            "Conan O'Brien",
+            "Scarlett Spears",
+            "Greta Lee",
+            "Shelby Rabara",
+            "Mykal-Michelle Harris",
+            "Craig Robinson",
+            "Jay Hernandez"
+        ],
+        "keywords": [
+            "farm",
+            "island",
+            "pig",
+            "horse",
+            "rescue mission",
+            "rivalry",
+            "sequel",
+            "love",
+            "friends",
+            "stranded",
+            "wedding",
+            "family",
+            "tire swing",
+            "walkie talkie",
+            "cowgirl",
+            "blunt",
+            "cowboy",
+            "nostalgic",
+            "buddy comedy",
+            "duringcreditsstinger",
+            "toy comes to life",
+            "hippo",
+            "abandonment",
+            "toilet paper",
+            "replacement",
+            "toy",
+            "frog",
+            "3d animation",
+            "fiction",
+            "tablet"
+        ],
+        "belongs_to_collection": {
+            "id": 10194,
+            "name": "Toy Story Collection",
+            "poster_path": "/rki5qLuwb0xnnE9seehxO9TlLhW.jpg",
+            "backdrop_path": "/hApclyB9NEZEQujAVajzi5iWE4a.jpg"
+        },
+        "metadata_status": "enriched",
+        "score": 0.5373,
+        "relevance": 0.5019,
+        "raw_relevance": 0.5032,
+        "evidence_coverage": 0.6,
+        "novelty": 0.7805,
+        "popularity_score": 0.7169,
+        "score_breakdown": {
+            "genres": 0.4738,
+            "directors": 0.5,
+            "cast": 0.5,
+            "keywords": 0.5493
+        },
+        "matched_features": {
+            "genres": [
+                {
+                    "name": "adventure",
+                    "score": 0.439,
+                    "confidence": 1.0,
+                    "evidence_count": 56,
+                    "affinity": 0.439
+                },
+                {
+                    "name": "family",
+                    "score": 0.464,
+                    "confidence": 0.973,
+                    "evidence_count": 18,
+                    "affinity": 0.464
+                },
+                {
+                    "name": "comedy",
+                    "score": 0.47,
+                    "confidence": 1.0,
+                    "evidence_count": 61,
+                    "affinity": 0.47
+                },
+                {
+                    "name": "animation",
+                    "score": 0.525,
+                    "confidence": 0.939,
+                    "evidence_count": 14,
+                    "affinity": 0.525
+                }
+            ],
+            "directors": [],
+            "cast": [],
+            "keywords": [
+                {
+                    "name": "rivalry",
+                    "score": 0.889,
+                    "confidence": 0.551,
+                    "evidence_count": 4,
+                    "affinity": 0.889
+                },
+                {
+                    "name": "3d animation",
+                    "score": 0.455,
+                    "confidence": 0.909,
+                    "evidence_count": 12,
+                    "affinity": 0.455
+                },
+                {
+                    "name": "friends",
+                    "score": 0.63,
+                    "confidence": 0.699,
+                    "evidence_count": 6,
+                    "affinity": 0.63
+                },
+                {
+                    "name": "love",
+                    "score": 0.429,
+                    "confidence": 0.753,
+                    "evidence_count": 7,
+                    "affinity": 0.429
+                },
+                {
+                    "name": "family",
+                    "score": 0.46,
+                    "confidence": 0.753,
+                    "evidence_count": 7,
+                    "affinity": 0.46
+                }
+            ]
+        },
+        "positive_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [],
+            "keywords": [
+                "rivalry"
+            ]
+        },
+        "negative_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [],
+            "keywords": []
+        },
+        "positive_match_count": 1,
+        "negative_match_count": 0,
+        "recommendation_type": "personalized",
+        "diversity_penalty": 0.013,
+        "ranking_score": 0.5243
+    },
+    {
+        "tmdb_id": 12153,
+        "title": "White Chicks",
+        "release_date": "2004-06-23",
+        "overview": "Two FBI agent brothers, Marcus and Kevin Copeland, accidentally foil a drug bust. To avoid being fired they accept a mission escorting a pair of socialites to the Hamptons--but when the girls are disfigured in a car accident, they refuse to go. Left without options, Marcus and Kevin decide to pose as the sisters, transforming themselves from black men into rich white women.",
+        "genre_ids": [
+            35,
+            80
+        ],
+        "vote_average": 6.964,
+        "vote_count": 4873,
+        "popularity": 17.667,
+        "original_language": "en",
+        "poster_path": "/aHTUpo45qy9QYIOnVITGGqLoVcA.jpg",
+        "genres": [
+            "Comedy",
+            "Crime"
+        ],
+        "directors": [
+            "Keenen Ivory Wayans"
+        ],
+        "cast": [
+            "Shawn Wayans",
+            "Marlon Wayans",
+            "Frankie Faison",
+            "Terry Crews",
+            "Faune Chambers Watkins",
+            "Rochelle Aytes",
+            "John Heard",
+            "Lochlyn Munro",
+            "Busy Philipps",
+            "Jennifer Carpenter"
+        ],
+        "keywords": [
+            "undercover",
+            "kidnapping",
+            "fbi",
+            "auction",
+            "nightclub",
+            "sleepover",
+            "cross dressing",
+            "car accident",
+            "shopping",
+            "news reporter",
+            "impersonation",
+            "burlesque",
+            "high society",
+            "fashion show",
+            "buddy cop",
+            "basketball player",
+            "socialite party",
+            "dance-off",
+            "hamptons",
+            "jealous wife",
+            "dumb blonde",
+            "brothers",
+            "absurd",
+            "cheerful",
+            "runway",
+            "fbi operation",
+            "drug bust"
+        ],
+        "belongs_to_collection": null,
+        "metadata_status": "enriched",
+        "score": 0.5417,
+        "relevance": 0.5209,
+        "raw_relevance": 0.5348,
+        "evidence_coverage": 0.6,
+        "novelty": 0.9189,
+        "popularity_score": 0.5299,
+        "score_breakdown": {
+            "genres": 0.4645,
+            "directors": 0.5,
+            "cast": 0.5,
+            "keywords": 0.689
+        },
+        "matched_features": {
+            "genres": [
+                {
+                    "name": "crime",
+                    "score": 0.459,
+                    "confidence": 0.99,
+                    "evidence_count": 23,
+                    "affinity": 0.459
+                },
+                {
+                    "name": "comedy",
+                    "score": 0.47,
+                    "confidence": 1.0,
+                    "evidence_count": 61,
+                    "affinity": 0.47
+                }
+            ],
+            "directors": [],
+            "cast": [],
+            "keywords": [
+                {
+                    "name": "kidnapping",
+                    "score": 0.689,
+                    "confidence": 0.632,
+                    "evidence_count": 5,
+                    "affinity": 0.689
+                }
+            ]
+        },
+        "positive_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [],
+            "keywords": [
+                "kidnapping"
+            ]
+        },
+        "negative_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [],
+            "keywords": []
+        },
+        "positive_match_count": 1,
+        "negative_match_count": 0,
+        "recommendation_type": "personalized",
+        "diversity_penalty": 0.0195,
+        "ranking_score": 0.5222
+    },
+    {
+        "tmdb_id": 801688,
+        "title": "Kalki 2898-AD",
+        "release_date": "2024-06-26",
+        "overview": "In the year 2898 AD, around 6000 years after Kurukshetra war, Ashwatthama gears up for his final battle of redemption at the sign of hope in a dystopian world and Bhairava, a wisecracking and self-interested bounty hunter, tired of the perilous life becomes the hurdle in the process.",
+        "genre_ids": [
+            18,
+            28,
+            14,
+            878
+        ],
+        "vote_average": 6.417,
+        "vote_count": 217,
+        "popularity": 249.4241,
+        "original_language": "te",
+        "poster_path": "/xRKmgcRUpjDubuWdHWpnXsdytY5.jpg",
+        "genres": [
+            "Drama",
+            "Action",
+            "Fantasy",
+            "Science Fiction"
+        ],
+        "directors": [
+            "Nag Ashwin"
+        ],
+        "cast": [
+            "Amitabh Bachchan",
+            "Prabhas",
+            "Deepika Padukone",
+            "Kamal Haasan",
+            "Saswata Chatterjee",
+            "Shobana",
+            "Rajendra Prasad",
+            "Pasupathy",
+            "Anna Ben",
+            "Keya Nair"
+        ],
+        "keywords": [
+            "rebellion",
+            "hero",
+            "temple",
+            "dystopia",
+            "villain",
+            "desert",
+            "religious statue",
+            "futuristic society",
+            "quest",
+            "imperialism",
+            "ancient temple",
+            "indian folklore",
+            "evil empire",
+            "fantasy",
+            "indian gods",
+            "mahabharat"
+        ],
+        "belongs_to_collection": {
+            "id": 1310970,
+            "name": "Kalki Cinematic Universe",
+            "poster_path": null,
+            "backdrop_path": "/on8c6SMsJFj8bhwWuR9rYYVM7cO.jpg"
+        },
+        "metadata_status": "enriched",
+        "score": 0.5373,
+        "relevance": 0.4709,
+        "raw_relevance": 0.4612,
+        "evidence_coverage": 0.75,
+        "novelty": 0.7419,
+        "popularity_score": 1.0,
+        "score_breakdown": {
+            "genres": 0.4209,
+            "directors": 0.5,
+            "cast": 0.407,
+            "keywords": 0.5112
+        },
+        "matched_features": {
+            "genres": [
+                {
+                    "name": "fantasy",
+                    "score": 0.313,
+                    "confidence": 0.993,
+                    "evidence_count": 25,
+                    "affinity": 0.313
+                },
+                {
+                    "name": "drama",
+                    "score": 0.519,
+                    "confidence": 1.0,
+                    "evidence_count": 64,
+                    "affinity": 0.519
+                },
+                {
+                    "name": "science fiction",
+                    "score": 0.43,
+                    "confidence": 1.0,
+                    "evidence_count": 50,
+                    "affinity": 0.43
+                },
+                {
+                    "name": "action",
+                    "score": 0.421,
+                    "confidence": 1.0,
+                    "evidence_count": 58,
+                    "affinity": 0.421
+                }
+            ],
+            "directors": [],
+            "cast": [
+                {
+                    "name": "deepika padukone",
+                    "score": 0.407,
+                    "confidence": 0.451,
+                    "evidence_count": 3,
+                    "affinity": 0.407
+                }
+            ],
+            "keywords": [
+                {
+                    "name": "hero",
+                    "score": 0.361,
+                    "confidence": 0.959,
+                    "evidence_count": 16,
+                    "affinity": 0.361
+                },
+                {
+                    "name": "villain",
+                    "score": 0.539,
+                    "confidence": 0.959,
+                    "evidence_count": 16,
+                    "affinity": 0.539
+                },
+                {
+                    "name": "dystopia",
+                    "score": 0.667,
+                    "confidence": 0.753,
+                    "evidence_count": 7,
+                    "affinity": 0.667
+                }
+            ]
+        },
+        "positive_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [],
+            "keywords": [
+                "dystopia"
+            ]
+        },
+        "negative_matches": {
+            "genres": [
+                "fantasy"
+            ],
+            "directors": [],
+            "cast": [],
+            "keywords": [
+                "hero"
+            ]
+        },
+        "positive_match_count": 1,
+        "negative_match_count": 2,
+        "recommendation_type": "personalized",
+        "diversity_penalty": 0.0156,
+        "ranking_score": 0.5217
+    },
+    {
+        "tmdb_id": 1458300,
+        "title": "The Mosquito Bowl",
+        "release_date": "2026-10-29",
+        "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+        "genre_ids": [
+            10752,
+            18
+        ],
+        "vote_average": 7.483,
+        "vote_count": 120,
+        "popularity": 106.6626,
+        "original_language": "en",
+        "poster_path": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+        "genres": [
+            "War",
+            "Drama"
+        ],
+        "directors": [
+            "Peter Berg"
+        ],
+        "cast": [
+            "Nicholas Galitzine",
+            "Bill Skarsgård",
+            "Ray Nicholson",
+            "Tom Francis",
+            "Brent Comer",
+            "Jack Ingram",
+            "Ella Newton",
+            "Peter Berg",
+            "Dominic Bogart",
+            "Lola Bond"
+        ],
+        "keywords": [
+            "based on novel or book",
+            "american football",
+            "world war ii",
+            "pearl harbor",
+            "marine corps",
+            "based on true story",
+            "okinawa",
+            "historical drama",
+            "1940s",
+            "college american football",
+            "battle of okinawa",
+            "sports drama"
+        ],
+        "belongs_to_collection": null,
+        "metadata_status": "enriched",
+        "score": 0.5703,
+        "relevance": 0.5178,
+        "raw_relevance": 0.5509,
+        "evidence_coverage": 0.35,
+        "novelty": 0.9091,
+        "popularity_score": 0.8472,
+        "score_breakdown": {
+            "genres": 0.6455,
+            "directors": 0.5,
+            "cast": 0.5,
+            "keywords": 0.5
+        },
+        "matched_features": {
+            "genres": [
+                {
+                    "name": "drama",
+                    "score": 0.519,
+                    "confidence": 1.0,
+                    "evidence_count": 64,
+                    "affinity": 0.519
+                },
+                {
+                    "name": "war",
+                    "score": 0.926,
+                    "confidence": 0.451,
+                    "evidence_count": 3,
+                    "affinity": 0.926
+                }
+            ],
+            "directors": [],
+            "cast": [],
+            "keywords": []
+        },
+        "positive_matches": {
+            "genres": [
+                "war"
+            ],
+            "directors": [],
+            "cast": [],
+            "keywords": []
+        },
+        "negative_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [],
+            "keywords": []
+        },
+        "positive_match_count": 1,
+        "negative_match_count": 0,
+        "recommendation_type": "personalized",
+        "diversity_penalty": 0.0534,
+        "ranking_score": 0.5169
+    },
+    {
+        "tmdb_id": 131631,
+        "title": "The Hunger Games: Mockingjay - Part 1",
+        "release_date": "2014-11-19",
+        "overview": "After surviving the Quarter Quell, Katniss finds herself in the hidden stronghold of District 13, where the rebellion against the Capitol is gaining momentum. Struggling with the weight of becoming the symbol of resistance, she must navigate fragile alliances while trying to protect those she loves. As propaganda battles rage and Panem moves closer to full-scale war, Katniss is forced to confront the true cost of revolution.",
+        "genre_ids": [
+            878,
+            12,
+            53
+        ],
+        "vote_average": 6.817,
+        "vote_count": 17342,
+        "popularity": 68.7345,
+        "original_language": "en",
+        "poster_path": "/4FAA18ZIja70d1Tu5hr5cj2q1sB.jpg",
+        "genres": [
+            "Science Fiction",
+            "Adventure",
+            "Thriller"
+        ],
+        "directors": [
+            "Francis Lawrence"
+        ],
+        "cast": [
+            "Jennifer Lawrence",
+            "Josh Hutcherson",
+            "Liam Hemsworth",
+            "Woody Harrelson",
+            "Elizabeth Banks",
+            "Julianne Moore",
+            "Philip Seymour Hoffman",
+            "Jeffrey Wright",
+            "Stanley Tucci",
+            "Donald Sutherland"
+        ],
+        "keywords": [
+            "based on novel or book",
+            "resistance",
+            "dystopia",
+            "post-apocalyptic future",
+            "sequel",
+            "female protagonist",
+            "bow and arrow",
+            "game",
+            "future war",
+            "revolt",
+            "class prejudice",
+            "curious",
+            "human subjugation",
+            "based on young adult novel",
+            "admiring"
+        ],
+        "belongs_to_collection": {
+            "id": 131635,
+            "name": "The Hunger Games Collection",
+            "poster_path": "/cEBNDEMGqvSvU0knEv9Wl3dk5kv.jpg",
+            "backdrop_path": "/Ipp7cegtub4t0mu7xaKLQkYoGc.jpg"
+        },
+        "metadata_status": "enriched",
+        "score": 0.5309,
+        "relevance": 0.4871,
+        "raw_relevance": 0.4829,
+        "evidence_coverage": 0.75,
+        "novelty": 0.8,
+        "popularity_score": 0.7685,
+        "score_breakdown": {
+            "genres": 0.4453,
+            "directors": 0.5,
+            "cast": 0.235,
+            "keywords": 0.667
+        },
+        "matched_features": {
+            "genres": [
+                {
+                    "name": "adventure",
+                    "score": 0.439,
+                    "confidence": 1.0,
+                    "evidence_count": 56,
+                    "affinity": 0.439
+                },
+                {
+                    "name": "science fiction",
+                    "score": 0.43,
+                    "confidence": 1.0,
+                    "evidence_count": 50,
+                    "affinity": 0.43
+                },
+                {
+                    "name": "thriller",
+                    "score": 0.467,
+                    "confidence": 0.999,
+                    "evidence_count": 35,
+                    "affinity": 0.467
+                }
+            ],
+            "directors": [],
+            "cast": [
+                {
+                    "name": "jennifer lawrence",
+                    "score": 0.235,
+                    "confidence": 0.451,
+                    "evidence_count": 3,
+                    "affinity": 0.235
+                }
+            ],
+            "keywords": [
+                {
+                    "name": "dystopia",
+                    "score": 0.667,
+                    "confidence": 0.753,
+                    "evidence_count": 7,
+                    "affinity": 0.667
+                }
+            ]
+        },
+        "positive_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [],
+            "keywords": [
+                "dystopia"
+            ]
+        },
+        "negative_matches": {
+            "genres": [],
+            "directors": [],
+            "cast": [
+                "jennifer lawrence"
+            ],
+            "keywords": []
+        },
+        "positive_match_count": 1,
+        "negative_match_count": 1,
+        "recommendation_type": "personalized",
+        "diversity_penalty": 0.0195,
+        "ranking_score": 0.5114
+    }
+]

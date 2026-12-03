@@ -7,9 +7,10 @@ import re
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "processed"
 
-TASTE_FILE = DATA / "taste_dna.json"
+TASTE_FILE = DATA / "taste_dna_v3.json"
 CANDIDATE_FILE = DATA / "candidate_metadata.json"
-OUTPUT_FILE = DATA / "recommendations_v2.json"
+OUTPUT_FILE = DATA / "recommendations_v3.json"
+DISCOVERY_OUTPUT_FILE = DATA / "discovery_recommendations_v3.json"
 
 WEIGHTS = {
     "genres": 0.35,
@@ -169,8 +170,7 @@ def calculate_category_score(
         confidence = preference.get("confidence", 0.0)
 
         # Confidence-adjusted preference in range [0, 1]
-        effective_preference = score * confidence
-        affinity = (effective_preference + 1.0) / 2.0
+        affinity = score
 
         matched.append({
             "name": preference["original_name"],
@@ -290,22 +290,22 @@ def score_movie(movie, profile_index, max_popularity):
         # Strongest positive signals first
         positive = [
             item for item in matches
-            if item["score"] * item["confidence"] > 0.10
+            if (item["score"] - 0.5) * item["confidence"] > 0.10
         ]
 
         positive.sort(
-            key=lambda item: item["score"] * item["confidence"],
+            key=lambda item: (item["score"] - 0.5) * 2 * item["confidence"],
             reverse=True
         )
 
         # Strongest negative signals first
         negative = [
             item for item in matches
-            if item["score"] * item["confidence"] < -0.10
+            if (item["score"] - 0.5) * item["confidence"] < -0.10
         ]
 
         negative.sort(
-            key=lambda item: item["score"] * item["confidence"]
+            key=lambda item: (item["score"] - 0.5) * 2 * item["confidence"]
         )
 
         positive_matches[category] = [
@@ -315,6 +315,15 @@ def score_movie(movie, profile_index, max_popularity):
         negative_matches[category] = [
             item["name"] for item in negative[:5]
         ]
+        positive_match_count = sum(
+            len(features)
+            for features in positive_matches.values()
+        )
+
+        negative_match_count = sum(
+            len(features)
+            for features in negative_matches.values()
+        )
 
 
     return {
@@ -328,7 +337,14 @@ def score_movie(movie, profile_index, max_popularity):
         "score_breakdown": breakdown,
         "matched_features": matched_features,
         "positive_matches": positive_matches,
-        "negative_matches": negative_matches
+        "negative_matches": negative_matches,
+        "positive_match_count": positive_match_count,
+        "negative_match_count": negative_match_count,
+        "recommendation_type": (
+            "personalized"
+            if positive_match_count > 0
+            else "discovery"
+        ),
     }
 
 
@@ -456,7 +472,7 @@ def main():
         default=0
     )
 
-    print("CINEMIND AI - RECOMMENDATION ENGINE V2")
+    print("CINEMIND AI - RECOMMENDATION ENGINE V3")
     print("=" * 55)
 
     print("Available candidates:", len(candidates))
@@ -472,19 +488,45 @@ def main():
         for movie in candidates
     ]
 
-    scored_movies.sort(
+    personalized_movies = [
+        movie for movie in scored_movies
+        if movie["positive_match_count"] > 0
+    ]
+
+    discovery_movies = [
+        movie for movie in scored_movies
+        if movie["positive_match_count"] == 0
+    ]
+
+    personalized_movies.sort(
         key=lambda movie: movie["score"],
         reverse=True
     )
 
+    discovery_movies.sort(
+        key=lambda movie: movie["score"],
+        reverse=True
+    )
+
+    print("\nPersonalized candidates:", len(personalized_movies))
+    print("Discovery candidates:", len(discovery_movies))
+
     recommendations = select_diverse_movies(
-        scored_movies,
+        personalized_movies,
         TOP_N
     )
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as file:
         json.dump(
             recommendations,
+            file,
+            indent=4,
+            ensure_ascii=False
+        )
+
+    with open(DISCOVERY_OUTPUT_FILE, "w", encoding="utf-8") as file:
+        json.dump(
+            discovery_movies,
             file,
             indent=4,
             ensure_ascii=False
@@ -515,7 +557,7 @@ def main():
                 print(f"      {category}: {', '.join(features)}")
 
     print("\nSaved:", OUTPUT_FILE)
-
+    print("Discovery candidates saved:", DISCOVERY_OUTPUT_FILE)
 
 if __name__ == "__main__":
     main()
