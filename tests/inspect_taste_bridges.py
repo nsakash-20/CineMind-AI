@@ -5,7 +5,7 @@ from pathlib import Path
 DATA_DIR = Path("data/processed")
 
 with open(DATA_DIR / "taste_bridge_recommendations.json",
-          "r", encoding="utf-8") as file:
+        "r", encoding="utf-8") as file:
     bridges = json.load(file)
 
 qualified = [
@@ -74,3 +74,52 @@ for movie in qualified:
         print(f"  Evidence: {evidence['movie']}")
         print("  Contributions:", contributions)
         print("  Dominant feature:", dominant)
+
+
+print("\nFEATURE COVERAGE AUDIT")
+print("======================")
+
+coverage_summary = {
+    category: 0
+    for category in FEATURE_WEIGHTS
+}
+
+for movie in qualified:
+
+    print(f"\n{movie['title']}")
+
+    for evidence in movie["supporting_evidence"][:3]:
+
+        breakdown = evidence["breakdown"]
+
+        active_features = [
+            category
+            for category in FEATURE_WEIGHTS
+            if breakdown.get(category, 0) > 0
+        ]
+
+        inactive_features = [
+            category
+            for category in FEATURE_WEIGHTS
+            if breakdown.get(category, 0) == 0
+        ]
+
+        coverage_weight = sum(
+            FEATURE_WEIGHTS[category]
+            for category in active_features
+        )
+
+        for category in active_features:
+            coverage_summary[category] += 1
+
+        print(f"  Evidence: {evidence['movie']}")
+        print("  Active features:", active_features)
+        print("  Zero-similarity features:", inactive_features)
+        print("  Active weight coverage:", round(coverage_weight, 2))
+        print("  Active feature count:", len(active_features))
+
+print("\nFEATURE ACTIVITY SUMMARY")
+print("========================")
+
+for category, count in coverage_summary.items():
+    print(f"{category}: {count} evidence pairs")
