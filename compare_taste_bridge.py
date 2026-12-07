@@ -6,7 +6,7 @@ DATA_DIR = Path("data/processed")
 
 BASELINE_FILE = DATA_DIR / "taste_bridge_recommendations.json"
 V2_FILE = DATA_DIR / "taste_bridge_recommendations_v2.json"
-
+V2_1_FILE = DATA_DIR / "taste_bridge_recommendations_v2_1.json"
 
 def load_results(path):
     with open(path, "r", encoding="utf-8") as file:
@@ -15,6 +15,7 @@ def load_results(path):
 
 baseline = load_results(BASELINE_FILE)
 v2 = load_results(V2_FILE)
+v2_1 = load_results(V2_1_FILE)
 
 baseline_rank = {
     str(movie["tmdb_id"]): i + 1
@@ -36,6 +37,16 @@ v2_map = {
     for movie in v2
 }
 
+v2_1_rank = {
+    str(movie["tmdb_id"]): i + 1
+    for i, movie in enumerate(v2_1)
+}
+
+v2_1_map = {
+    str(movie["tmdb_id"]): movie
+    for movie in v2_1
+}
+
 common_ids = set(baseline_map) & set(v2_map)
 
 print("\nCINEMIND AI - TASTE BRIDGE COMPARISON")
@@ -43,7 +54,13 @@ print("=" * 55)
 
 print("Baseline candidates:", len(baseline))
 print("V2 candidates:", len(v2))
-print("Common candidates:", len(common_ids))
+print("Common candidates:", len(v2_1))
+common_all=(
+    set(baseline_map)
+    &set(v2_map)
+    &set(v2_1_map)
+)
+print("Common candidates across all versions:",len(common_all))
 
 print("\nTOP 10 BASELINE COMPARISON")
 print("=" * 55)
@@ -56,6 +73,7 @@ for movie in baseline[:10]:
         continue
 
     updated = v2_map[movie_id]
+    updated_v2_1 = v2_1_map[movie_id]
 
     old_rank = baseline_rank[movie_id]
     new_rank = v2_rank[movie_id]
@@ -92,6 +110,15 @@ for i, movie in enumerate(v2[:10], start=1):
         f"| Score: {movie['bridge_score']:.4f}"
     )
 
+print("\nTOP 10 V2.1 RECOMMENDATIONS")
+print("=" * 55)
+
+for i, movie in enumerate(v2_1[:10], start=1):
+    print(
+        f"{i:2}. {movie['title']} "
+        f"| Score: {movie['bridge_score']:.4f}"
+    )
+
 print("\nOVERALL RANKING STABILITY")
 print("=" * 55)
 
@@ -108,4 +135,34 @@ if rank_changes:
     print(f"Average absolute rank change: {average_change:.2f}")
     print(f"Unchanged ranks: {unchanged}/{len(common_ids)}")
 
+print("\nV2 vs V2.1 RANKING STABILITY")
+print("=" * 55)
+
+rank_changes_v2_1 = [
+    abs(v2_rank[movie_id] - v2_1_rank[movie_id])
+    for movie_id in set(v2_map) & set(v2_1_map)
+]
+
+if rank_changes_v2_1:
+    average_change = (
+        sum(rank_changes_v2_1) / len(rank_changes_v2_1)
+    )
+
+    unchanged = sum(
+        change == 0 for change in rank_changes_v2_1
+    )
+
+    print("Shared candidates:", len(rank_changes_v2_1))
+    print(f"Average absolute rank change: {average_change:.2f}")
+    print(
+        f"Unchanged ranks: "
+        f"{unchanged}/{len(rank_changes_v2_1)}"
+    )
+
 print("\nCOMPARISON COMPLETE")
+print(f"  V2.1 rank: {v2_1_rank[movie_id]}")
+print(f"  V2.1 score: {updated_v2_1['bridge_score']:.4f}")
+print(
+    f"  V2.1 score change vs V2: "
+    f"{updated_v2_1['bridge_score'] - updated['bridge_score']:+.4f}"
+)
