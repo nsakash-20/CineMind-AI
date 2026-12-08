@@ -7,6 +7,7 @@ DATA_DIR = Path("data/processed")
 BASELINE_FILE = DATA_DIR / "taste_bridge_recommendations.json"
 V2_FILE = DATA_DIR / "taste_bridge_recommendations_v2.json"
 V2_1_FILE = DATA_DIR / "taste_bridge_recommendations_v2_1.json"
+V2_2_FILE = DATA_DIR / "taste_bridge_recommendations_v2_2.json"
 
 def load_results(path):
     with open(path, "r", encoding="utf-8") as file:
@@ -16,6 +17,7 @@ def load_results(path):
 baseline = load_results(BASELINE_FILE)
 v2 = load_results(V2_FILE)
 v2_1 = load_results(V2_1_FILE)
+v2_2 = load_results(V2_2_FILE)
 
 baseline_rank = {
     str(movie["tmdb_id"]): i + 1
@@ -45,6 +47,16 @@ v2_1_rank = {
 v2_1_map = {
     str(movie["tmdb_id"]): movie
     for movie in v2_1
+}
+
+v2_2_map = {
+    str(movie["tmdb_id"]): movie
+    for movie in v2_2
+}
+
+v2_2_rank = {
+    movie_id: rank
+    for rank, movie_id in enumerate(v2_2_map, start=1)
 }
 
 common_ids = set(baseline_map) & set(v2_map)
@@ -135,6 +147,7 @@ if rank_changes:
     print(f"Average absolute rank change: {average_change:.2f}")
     print(f"Unchanged ranks: {unchanged}/{len(common_ids)}")
 
+
 print("\nV2 vs V2.1 RANKING STABILITY")
 print("=" * 55)
 
@@ -144,25 +157,61 @@ rank_changes_v2_1 = [
 ]
 
 if rank_changes_v2_1:
-    average_change = (
-        sum(rank_changes_v2_1) / len(rank_changes_v2_1)
-    )
-
-    unchanged = sum(
-        change == 0 for change in rank_changes_v2_1
-    )
+    average_change = sum(rank_changes_v2_1) / len(rank_changes_v2_1)
+    unchanged = sum(change == 0 for change in rank_changes_v2_1)
 
     print("Shared candidates:", len(rank_changes_v2_1))
     print(f"Average absolute rank change: {average_change:.2f}")
+    print(f"Unchanged ranks: {unchanged}/{len(rank_changes_v2_1)}")
+
+
+print("\nV2.1 vs V2.2 RANKING STABILITY")
+print("=" * 55)
+
+rank_changes_v2_2 = [
+    abs(v2_1_rank[movie_id] - v2_2_rank[movie_id])
+    for movie_id in set(v2_1_map) & set(v2_2_map)
+]
+
+if rank_changes_v2_2:
+    average_change = sum(rank_changes_v2_2) / len(rank_changes_v2_2)
+    unchanged = sum(change == 0 for change in rank_changes_v2_2)
+
+    print("Shared candidates:", len(rank_changes_v2_2))
+    print(f"Average absolute rank change: {average_change:.2f}")
+    print(f"Unchanged ranks: {unchanged}/{len(rank_changes_v2_2)}")
+
+
+print("\nTOP 10 V2.2 RECOMMENDATIONS")
+print("=" * 55)
+
+for rank, (movie_id, item) in enumerate(
+    sorted(
+        v2_2_map.items(),
+        key=lambda pair: pair[1]["bridge_score"],
+        reverse=True
+    )[:10],
+    start=1
+):
     print(
-        f"Unchanged ranks: "
-        f"{unchanged}/{len(rank_changes_v2_1)}"
+        f"{rank:2}. {item['title']} | "
+        f"Score: {item['bridge_score']:.4f}"
     )
 
+
+print("\nV2.1 vs V2.2 TOP 10 SCORE COMPARISON")
+print("=" * 55)
+
+for movie_id, item in list(v2_1_map.items())[:10]:
+    updated = v2_2_map.get(movie_id)
+
+    if updated:
+        print(f"\n{item['title']}")
+        print(f"  V2.1 score: {item['bridge_score']:.4f}")
+        print(f"  V2.2 score: {updated['bridge_score']:.4f}")
+        print(
+            f"  Score change: "
+            f"{updated['bridge_score'] - item['bridge_score']:+.4f}"
+        )
 print("\nCOMPARISON COMPLETE")
-print(f"  V2.1 rank: {v2_1_rank[movie_id]}")
-print(f"  V2.1 score: {updated_v2_1['bridge_score']:.4f}")
-print(
-    f"  V2.1 score change vs V2: "
-    f"{updated_v2_1['bridge_score'] - updated['bridge_score']:+.4f}"
-)
+
