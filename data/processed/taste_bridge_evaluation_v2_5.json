@@ -1,0 +1,38 @@
+{
+    "version": "V2.5",
+    "random_seed": 42,
+    "test_size": 0.2,
+    "top_k": 10,
+    "training_movies": 179,
+    "held_out_movies": 45,
+    "relevant_held_out_movies": 25,
+    "recommendations_generated": 164,
+    "metrics": {
+        "precision_at_10": 0.8,
+        "recall_at_10": 0.32,
+        "ndcg_at_10": 0.7166,
+        "hit_rate_at_10": 1.0
+    },
+    "recovered_movies": [
+        {
+            "title": "Cars",
+            "tmdb_id": 920,
+            "bridge_score": 0.2079
+        },
+        {
+            "title": "Gifted",
+            "tmdb_id": 400928,
+            "bridge_score": 0.2024
+        },
+        {
+            "title": "Interstellar",
+            "tmdb_id": 157336,
+            "bridge_score": 0.1866
+        },
+        {
+            "title": "Reservoir Dogs",
+            "tmdb_id": 500,
+            "bridge_score": 0.1826
+        }
+    ]
+}

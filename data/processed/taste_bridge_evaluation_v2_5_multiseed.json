@@ -1,0 +1,102 @@
+{
+    "version": "V2.5",
+    "evaluation_type": "multi_seed_holdout",
+    "random_seeds": [
+        42,
+        21,
+        7,
+        100,
+        2026
+    ],
+    "test_size": 0.2,
+    "top_k": 10,
+    "runs": [
+        {
+            "seed": 42,
+            "training_movies": 179,
+            "held_out_movies": 45,
+            "relevant_movies": 25,
+            "recommendations_generated": 164,
+            "full_pool_precision_at_10": 0.4,
+            "full_pool_recall_at_10": 0.16,
+            "conditional_precision_at_10": 0.8,
+            "conditional_ndcg_at_10": 0.716576357202343,
+            "hit_rate_at_10": 1.0
+        },
+        {
+            "seed": 21,
+            "training_movies": 179,
+            "held_out_movies": 45,
+            "relevant_movies": 26,
+            "recommendations_generated": 164,
+            "full_pool_precision_at_10": 0.2,
+            "full_pool_recall_at_10": 0.07692307692307693,
+            "conditional_precision_at_10": 0.8,
+            "conditional_ndcg_at_10": 0.7713804074672375,
+            "hit_rate_at_10": 1.0
+        },
+        {
+            "seed": 7,
+            "training_movies": 179,
+            "held_out_movies": 45,
+            "relevant_movies": 24,
+            "recommendations_generated": 164,
+            "full_pool_precision_at_10": 0.4,
+            "full_pool_recall_at_10": 0.16666666666666666,
+            "conditional_precision_at_10": 0.9,
+            "conditional_ndcg_at_10": 0.7520407384988146,
+            "hit_rate_at_10": 1.0
+        },
+        {
+            "seed": 100,
+            "training_movies": 179,
+            "held_out_movies": 45,
+            "relevant_movies": 25,
+            "recommendations_generated": 164,
+            "full_pool_precision_at_10": 0.3,
+            "full_pool_recall_at_10": 0.12,
+            "conditional_precision_at_10": 0.7,
+            "conditional_ndcg_at_10": 0.5320998275547729,
+            "hit_rate_at_10": 1.0
+        },
+        {
+            "seed": 2026,
+            "training_movies": 179,
+            "held_out_movies": 45,
+            "relevant_movies": 29,
+            "recommendations_generated": 164,
+            "full_pool_precision_at_10": 0.1,
+            "full_pool_recall_at_10": 0.034482758620689655,
+            "conditional_precision_at_10": 0.7,
+            "conditional_ndcg_at_10": 0.43382193528951013,
+            "hit_rate_at_10": 1.0
+        }
+    ],
+    "aggregate_results": {
+        "full_pool_precision_at_10": {
+            "mean": 0.28,
+            "std_dev": 0.1166
+        },
+        "full_pool_recall_at_10": {
+            "mean": 0.1116,
+            "std_dev": 0.0502
+        },
+        "conditional_precision_at_10": {
+            "mean": 0.78,
+            "std_dev": 0.0748
+        },
+        "conditional_ndcg_at_10": {
+            "mean": 0.6412,
+            "std_dev": 0.134
+        },
+        "hit_rate_at_10": {
+            "mean": 1.0,
+            "std_dev": 0.0
+        }
+    },
+    "metric_notes": {
+        "full_pool_precision_at_10": "Lower-bound proxy: unjudged candidates are not known to be irrelevant.",
+        "conditional_precision_at_10": "Precision among held-out rated movies only.",
+        "conditional_ndcg_at_10": "NDCG among held-out rated movies only."
+    }
+}
